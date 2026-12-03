@@ -1,0 +1,558 @@
+ID,Player,Display name,Position/s,England goals,Nationality,England caps,England hat-tricks,Attack,Defence,Managed in PL,Info/traits,Leagues played in,Club/s,Gender
+1,Harry Kane,Kane,ST,93,England,127,5,98,19,FALSE,"chem-kaneson, chem-kanesterling, chem-eriksenkane, chem-allikane, fft-plgoatfalsenine, ","PL, Bundesliga","Tottenham Hotspur, Leyton Orient, Millwall, Norwich City, Leicester City, Bayern Munich",M
+2,Wayne Rooney,Rooney,"ST, CM",53,England,120,0,98,22,FALSE,"chem-rooneyronaldo, chem-rooneyronaldotevez, chem-rooneyowen, fft-plgoat, fft-goat, ,","PL, MLS","Everton, Manchester United, DC United, Derby County",M
+3,Ellen White,E. White,ST,52,England,113,2,97,22,FALSE,"EURO, chem-meadwhite, chem-kirbywhite, fft-goat","WPL, WSL","Chelsea, Leeds Carnegie, Arsenal, Notts County, Birmingham City, Manchester City",F
+4,Bobby Charlton,B. Charlton,"CM, ST, LM",49,England,106,4,98,35,FALSE,"WC, BDO, Charltonfamchem-charltongreaves, chem-charltonhurst, fft-goat, ",First Division,"Manchester United, Preston North End, Waterford",M
+5,Gary Lineker,Lineker,ST,48,England,80,5,96,8,FALSE,"chem-linekerbeardsley, fft-goat","First Division, La Liga, J1 League","Leicester City, Everton, Barcelona, Tottenham Hotspur, Nagoya Grampus Eight",M
+6,Kelly Smith,K. Smith,"ST, CM",46,England,117,2,98,28,FALSE,", chem-smithyankey, fft-goat, ","WPL, WPS, WSL","Wembley, Arsenal, New Jersey Wildcats, Boston Breakers",F
+7,Jimmy Greaves,Greaves,ST,44,England,57,6,99,8,FALSE,"WC, chem-charltongreaves, fft-goat, ","First Division, Serie A","Chelsea, AC Milan, Tottenham Hotspur, West Ham United",M
+8,Michael Owen,Owen,ST,40,England,89,2,81,3,FALSE,"BDO, chem-fowlerowen, chem-owenheskey, chem-rooneyowen, fft-plgoat","PL, La Liga","Liverpool, Real Madrid, Newcastle United, Manchester United, Stoke City",M
+9,Fara Williams,F. Williams,CM,40,England,172,2,86,74,FALSE,", fft-goat","WPL, WSL","Chelsea, Charlton Athletic, Everton, Liverpool, Arsenal, Reading",F
+10,Beth Mead,Mead,"RM, LM, ST",40,England,83,4,92,28,FALSE,"EURO, chem-meadwhite, ",WSL,"Sunderland, Arsenal, Manchester City",F
+11,Georgia Stanway,Stanway,CM,35,England,95,1,86,72,FALSE,"EURO,, ","WSL, Frauen-Bundesliga","Blackburn Rovers, Manchester City, Bayern Munich, Arsenal",F
+12,Eni Aluko,Aluko,"ST, RM, LM",33,England,105,1,86,18,FALSE,,"WPL, WPS, WSL, Serie A Femminile","Birmingham City, Charlton Athletic, Chelsea, Saint Louis Athletica, Atlanta Beat, Sky Blue FC, Juventus",F
+13,Karen Carney,Carney,"RM, LM, CM",33,England,144,2,85,32,FALSE,,"WPL, WPS, WSL","Birmingham City, Arsenal, Chicago Red Stars, Chelsea",F
+14,Alessia Russo,Russo,ST,33,England,69,1,91,24,FALSE,"EUROchem-russotoone, ,, ",WSL,"Chelsea, Brighton, Manchester United, Arsenal",F
+15,Tom Finney,Finney,"RM, LM, ST",30,England,76,1,94,20,FALSE,"fft-goat, ",First Division,Preston North End,M
+16,Alan Shearer,Shearer,ST,30,England,63,1,99,12,TRUE,"chem-shearersutton, chem-shearerferdinand, chem-shearersheringham, fft-goat, fft-plgoat","First Division, PL","Southampton, Blackburn Rovers, Newcastle United",M
+17,Nat Lofthouse,Lofthouse,ST,30,England,33,1,95,15,FALSE,", fft-goat, ,",First Division,Bolton Wanderers,M
+18,Frank Lampard,Lampard,CM,29,England,106,0,90,42,TRUE,", chem-lamparddrogba, chem-lampardgerrard, fft-plgoat, chem-ballacklampard, ","PL, MLS","West Ham United, Swansea City, Chelsea, Manchester City, New York City FC",M
+19,Vivian Woodward,Woodward,ST,29,England,23,4,94,14,FALSE,", fft-goat, ,",First Division,"Tottenham Hotspur, Chelsea",M
+20,Steve Bloomer,Bloomer,ST,28,England,23,2,96,10,FALSE,fft-goat,First Division,"Derby County, Middlesbrough",M
+21,Karen Walker,Kar. Walker,ST,28,England,86,1,91,18,FALSE,", fft-goat, ,",WPL,"Doncaster Belles, Leeds United",F
+22,David Platt,Platt,CM,27,England,62,1,85,52,FALSE,,"First Division, Serie A, PL","Crewe Alexandra, Aston Villa, Bari, Juventus, Sampdoria, Arsenal, Nottingham Forest",M
+23,Bryan Robson,B. Robson,CM,26,England,90,1,84,78,TRUE,"fft-goat,","First Division, PL","West Bromwich Albion, Manchester United, Middlesbrough",M
+24,Jill Scott,J. Scott,CM,26,England,161,0,76,82,FALSE,"EURO, fft-goat,, ","WPL, WSL","Sunderland, Everton, Manchester City, Aston Villa",F
+25,Geoff Hurst,Hurst,ST,24,England,49,2,94,18,FALSE,"WC, chem-hurstpeters, chem-moorehurstpeters, chem-charltonhurst, fft-goat, ,","First Division, NASL","West Ham United, Stoke City, West Bromwich Albion, Seattle Sounders",M
+26,Ella Toone,Toone,"CM, LM, RM",24,England,69,2,85,38,FALSE,"EURO, chem-russotoone",WSL,"Blackburn Rovers, Manchester City, Manchester United",F
+27,Stan Mortensen,Mortensen,ST,23,England,25,3,93,14,FALSE,", chem-matthewsmortensen, fft-goat",First Division,"Blackpool, Hull City, Southport",M
+28,Peter Crouch,Crouch,ST,22,England,42,1,80,18,FALSE,"chem-crouchdefoe, fft-plgoat,",PL,"Tottenham Hotspur, Queens Park Rangers, Portsmouth, Aston Villa, Norwich City, Southampton, Liverpool, Stoke City, Burnley",M
+29,Tommy Lawton,Lawton,ST,22,England,23,2,94,14,FALSE,"fft-goat, ,",First Division,"Burnley, Everton, Chelsea, Notts County, Brentford, Arsenal",M
+30,Toni Duggan,Duggan,"LM, ST",22,England,79,2,83,20,FALSE,", ","WPL, WSL, Liga F","Everton, Manchester City, Barcelona, Atletico Madrid",F
+31,Lucy Bronze,Bronze,RB,22,England,148,0,74,95,FALSE,"EURO, chem-bronzewalsh, fft-goat,","WPL, WSL, Division 1 Feminine, Liga F","Sunderland, Everton, Liverpool, Manchester City, Lyon, Barcelona, Chelsea",F
+32,Steven Gerrard,Gerrard,"CM, RM",21,England,114,0,89,68,TRUE,"chem-lampardgerrard, fft-plgoat, fft-goat,","PL, MLS","Liverpool, LA Galaxy",M
+33,Kevin Keegan,Keegan,"ST, RM",21,England,63,0,92,22,TRUE,"BDO, fft-goat, ","First Division, Bundesliga","Scunthorpe United, Liverpool, Hamburger SV, Southampton, Newcastle United",M
+34,Mick Channon,Channon,ST,21,England,46,0,84,14,FALSE,,First Division,"Southampton, Manchester City, Newcastle United, Bristol Rovers, Norwich City, Portsmouth",M
+35,Lauren Hemp,Hemp,LM,21,England,80,1,89,30,FALSE,EURO,WSL,"Norwich City, Bristol City, Manchester City",F
+36,Raheem Sterling,Sterling,"LM, RM, ST",20,England,82,1,79,19,FALSE,", chem-kanesterling, chem-sanesterling, chem-sturridgesuarezsterling, fft-plgoat, ","PL, Eredivisie","Liverpool, Manchester City, Chelsea, Arsenal",M
+37,Martin Peters,Peters,"CM, LM",20,England,67,0,82,58,FALSE,"WC, chem-hurstpeters, chem-moorehurstpeters",First Division,"West Ham United, Tottenham Hotspur, Norwich City, Sheffield United",M
+38,Jermain Defoe,Defoe,ST,20,England,57,1,77,9,FALSE,"chem-crouchdefoe, fft-plgoat","PL, MLS, SPL","West Ham United, Bournemouth, Tottenham Hotspur, Portsmouth, Toronto FC, Sunderland, Rangers",M
+39,Rachel Yankey,Yankey,LM,20,England,129,0,86,32,FALSE,"chem-smithyankey, fft-goat, ","WPL, WSL","Arsenal, Laval Dynamite, Fulham, Birmingham City, New Jersey Wildcats, Notts County",F
+40,Marcus Rashford,Rashford,"LM, ST",19,England,78,0,80,18,FALSE,", ",PL,"Manchester United, Aston Villa",M
+41,Bukayo Saka,Saka,"RM, LB",19,England,59,1,87,38,FALSE,", chem-sakabellingham, ",PL,Arsenal,M
+42,Fran Kirby,Kirby,"CM, ST",19,England,77,0,89,26,FALSE,"EUROchem-kirbywhite, chem-kerrkirby",WSL,"Reading, Chelsea, Brighton",F
+43,Jodie Taylor,J. Taylor,ST,19,England,51,2,85,16,FALSE,", ","WPL, Damallsvenskan, NWSL, WSL, Division 1 Feminine","Tranmere Rovers, Melbourne Victory, Birmingham City, Goteborg, Washington Spirit, Portland Thorns, Arsenal, Reign FC, Lyon, San Diego Wave",F
+44,Johnny Haynes,Haynes,"CM, ST",18,England,56,1,85,30,FALSE,,First Division,Fulham,M
+45,Roger Hunt,Hunt,ST,18,England,34,1,88,16,FALSE,WC,First Division,"Liverpool, Bolton Wanderers",M
+46,Dixie Dean,Dean,ST,18,England,16,2,99,12,FALSE,"fft-goat, ,",First Division,"Tranmere Rovers, Everton, Notts County, Sligo Rovers",M
+47,David Beckham,Beckham,"RM, CM",17,England,115,0,86,45,FALSE,"chem-beckhamneville, fft-plgoat, fft-goat","PL, La Liga, MLS, Serie A, Ligue 1","Manchester United, Preston North End, Real Madrid, LA Galaxy, AC Milan, PSG",M
+48,Nikita Parris,Parris,"RM, ST",17,England,74,0,84,22,FALSE,EURO,"WSL, Division 1 Feminine","Everton, Manchester City, Lyon, Arsenal, Manchester United, Brighton",F
+49,Tony Woodcock,Woodcock,ST,16,England,42,0,83,14,FALSE,,"First Division, Bundesliga","Nottingham Forest, 1. FC Koln, Arsenal",M
+50,Danny Welbeck,Welbeck,"ST, LM",16,England,42,0,76,24,FALSE,,PL,"Manchester United, Preston North End, Sunderland, Arsenal, Watford, Brighton, Chelsea",M
+51,Tommy Taylor,T. Taylor,ST,16,England,19,2,91,14,FALSE,", ",First Division,"Barnsley, Manchester United",M
+52,Sue Smith,S. Smith,LM,16,England,94,1,81,26,FALSE,,"WPL, WSL","Tranmere Rovers, Leeds Carnegie, Lincoln Ladies, Doncaster Rovers Belles",F
+53,Rachel Daly,Daly,"ST, LB, RB",16,England,84,0,86,78,FALSE,"EURO,","WSL, NWSL","Leeds United, Lincoln Ladies, Houston Dash, West Ham United, Aston Villa",F
+54,Lianne Sanderson,Sanderson,ST,15,England,50,0,83,16,FALSE,", ","WPL, WPS, Liga F, NWSL, WSL, Serie A Femminile","Arsenal, Chelsea, Philadelphia Independence, Espanyol, DC United, Boston Breakers, Apollon Limassol, Portland Thorns, Orlando Pride, Western New York Flash, Juventus",F
+55,Paul Scholes,Scholes,CM,14,England,66,1,88,48,FALSE,"fft-plgoat, fft-goat",PL,Manchester United,M
+56,Jude Bellingham,Bellingham,CM,14,England,62,0,88,66,FALSE,", chem-ricebellingham, chem-sakabellingham,","Bundesliga, La Liga","Birmingham City, Borussia Dortmund, Real Madrid",M
+57,Tinsley Lindley,Lindley,ST,14,England,13,1,89,10,FALSE,,"Amateur, First Division","Cambridge University, Corinthian, Nottingham Forest, Notts County",M
+58,Paul Mariner,Mariner,ST,13,England,35,0,82,16,FALSE,,"First Division, NASL","Plymouth Argyle, Ipswich Town, Arsenal, Portsmouth, Albany Capitals",M
+59,Martin Chivers,Chivers,ST,13,England,24,0,84,14,FALSE,",, ","First Division, Swiss Super League","Southampton, Tottenham Hotspur, Servette, Norwich City, Brighton",M
+60,Bobby Smith,B. Smith,ST,13,England,15,0,88,14,FALSE,", chem-greavessmith, ,",First Division,"Chelsea, Tottenham Hotspur, Brighton",M
+61,Steph Houghton,Houghton,"CB, RB, CM",13,England,121,0,48,92,FALSE,fft-goat,"WPL, WSL","Sunderland, Leeds Carnegie, Arsenal, Manchester City",F
+62,Trevor Francis,T. Francis,"ST, RM",12,England,52,0,85,18,TRUE,,"First Division, NASL, Serie A, SPL, PL","Birmingham City, Detroit Express, Nottingham Forest, Manchester City, Sampdoria, Atalanta, Rangers, Queens Park Rangers, Sheffield Wednesday",M
+63,Cliff Bastin,Bastin,"LM, ST",12,England,21,0,89,20,FALSE,", ",First Division,"Exeter City, Arsenal",M
+64,John Goodall,J. Goodall,"ST, CM",12,England,14,0,90,16,FALSE,", fft-goat",First Division,"Preston North End, Derby County, New Brighton Tower, Glossop, Watford",M
+65,Gillian Coulthard,Coulthard,CM,12,England,119,0,78,82,FALSE,"fft-goat, ,",WPL,Doncaster Belles,F
+66,Faye White,F. White,CB,12,England,90,0,32,92,FALSE,"fft-goat,","WPL, WSL","Horsham, Arsenal",F
+67,Alex Scott,Al. Scott,"RB, RM",12,England,140,0,64,90,FALSE,fft-goat,"WPL, WPS, WSL","Arsenal, Birmingham City, Boston Breakers",F
+68,John Barnes,J. Barnes,"LM, CM",11,England,79,0,86,28,FALSE,"fft-goat, ","First Division, PL","Watford, Liverpool, Newcastle United, Charlton Athletic",M
+69,Stanley Matthews,Matthews,RM,11,England,54,1,93,15,FALSE,"BDO, fft-goat, ",First Division,"Stoke City, Blackpool",M
+70,Teddy Sheringham,Sheringham,ST,11,England,51,0,81,6,FALSE,", chem-shearersheringham, fft-plgoat, ","First Division, PL","Millwall, Nottingham Forest, Tottenham Hotspur, Manchester United, Portsmouth, West Ham United, Colchester United",M
+71,Bryan Douglas,Douglas,RM,11,England,36,0,81,18,FALSE,,First Division,Blackburn Rovers,M
+72,Wilf Mannion,Mannion,"ST, CM",11,England,26,1,86,20,FALSE,,First Division,"Middlesbrough, Hull City",M
+73,G. O. Smith,G. O. Smith,ST,11,England,20,0,88,12,FALSE,", ",Amateur,"Old Carthusians, Corinthian",M
+74,Charles Bambridge,Bambridge,"LM, ST",11,England,18,1,84,20,FALSE,", ",Amateur,"Swifts, Corinthian",M
+75,Jess Clarke,J. Clarke,"RM, LM",11,England,51,0,79,22,FALSE,,"WPL, WSL","Leeds Carnegie, Lincoln Ladies, Notts County, Liverpool, Durham, Sheffield United",F
+76,Beth England,England,ST,11,England,26,0,85,20,FALSE,EURO,WSL,"Doncaster Rovers Belles, Sheffield Wednesday, Chelsea, Liverpool, Tottenham Hotspur, Crystal Palace",F
+77,Lauren James,L. James,"RM, LM, CM, ST",11,England,42,0,90,24,FALSE,"EURO, Jamesfam, ",WSL,"Arsenal, Manchester United, Chelsea",F
+78,Paul Gascoigne,Gascoigne,CM,10,England,57,0,89,36,FALSE,fft-goat,"First Division, Serie A, SPL, PL","Newcastle United, Tottenham Hotspur, Lazio, Rangers, Middlesbrough, Everton, Burnley",M
+79,Joe Cole,J. Cole,"LM, RM, CM",10,England,56,0,78,24,FALSE,,"PL, Ligue 1, NASL","West Ham United, Chelsea, Liverpool, Lille, Aston Villa, Coventry City, Tampa Bay Rowdies",M
+80,Ron Flowers,R. Flowers,CM,10,England,49,0,64,82,FALSE,"WC,, ",First Division,"Wolverhampton Wanderers, Northampton Town",M
+81,Francis Lee,F. Lee,"ST, RM",10,England,27,0,86,18,FALSE,,First Division,"Bolton Wanderers, Manchester City, Derby County",M
+82,Allan Clarke,Clarke,ST,10,England,19,0,86,14,FALSE,,First Division,"Walsall, Fulham, Leicester City, Leeds United, Barnsley",M
+83,Eric Brook,Brook,"LM, ST",10,England,18,0,86,18,FALSE,", ",First Division,"Barnsley, Manchester City",M
+84,Jackie Milburn,Milburn,"ST, RM",10,England,13,1,91,14,FALSE,", Charltonfam, fft-goat, ",First Division,"Newcastle United, Linfield",M
+85,Dennis Wilshaw,Wilshaw,"ST, LM",10,England,12,1,85,16,FALSE,",",First Division,"Wolverhampton Wanderers, Walsall, Stoke City",M
+86,Amanda Barr,Barr,"ST, RM",10,England,39,0,78,18,FALSE,,WPL,"Sheffield Wednesday, Doncaster Belles, Everton, Charlton Athletic, Birmingham City, Leeds United, Blackburn Rovers",F
+87,Peter Beardsley,Beardsley,"ST, CM, RM",9,England,59,0,84,20,FALSE,chem-linekerbeardsley,"First Division, NASL, PL","Carlisle United, Vancouver Whitecaps, Newcastle United, Liverpool, Everton, Bolton Wanderers, Manchester City, Fulham, Hartlepool United",M
+88,Colin Bell,Bell,CM,9,England,48,0,82,74,FALSE,fft-goat,"First Division, NASL","Bury, Manchester City, San Jose Earthquakes",M
+89,Ian Wright,I. Wright,ST,9,England,33,1,91,10,FALSE,"Wrightfam, fft-plgoat, ","First Division, PL, SPL","Crystal Palace, Arsenal, West Ham United, Nottingham Forest, Celtic, Burnley",M
+90,Mark Hateley,Hateley,ST,9,England,32,0,81,15,FALSE,,"First Division, Serie A, Ligue 1, SPL, PL","Coventry City, Portsmouth, AC Milan, Monaco, Rangers, Queens Park Rangers, Leeds United, Hull City",M
+91,Billy Walker,B. Walker,ST,9,England,18,0,85,16,FALSE,,First Division,Aston Villa,M
+92,Roy Bentley,R. Bentley,"ST, CB",9,England,12,1,85,55,FALSE,", ",First Division,"Bristol City, Newcastle United, Chelsea, Fulham, Queens Park Rangers",M
+93,Harold Fleming,Fleming,"ST, CM",9,England,11,1,85,18,FALSE,,Southern League,Swindon Town,M
+94,Willie Hall,W. Hall,"ST, CM, RB, LB",9,England,10,1,83,48,FALSE,", ",First Division,"Notts County, Tottenham Hotspur",M
+95,Marieanne Spacey,Spacey,"ST, CM",9,England,94,3,90,24,FALSE,", fft-goat",WPL,"Friends of Fulham, HJK, Arsenal, Fulham",F
+96,Rachel Unitt,Unitt,LB,9,England,102,0,44,86,FALSE,", ","WPL, WPS, WSL","Wolverhampton Wanderers, Everton, Fulham, Leeds United, New Jersey Wildcats, Linkoping, Birmingham City, Notts County, London Bees",F
+97,Chloe Kelly,C. Kelly,"RM, LM",9,England,67,0,85,24,FALSE,"EURO, ",WSL,"Arsenal, Everton, Manchester City",F
+98,Declan Rice,Rice,CM,8,England,82,0,60,89,FALSE,"chem-ricebellingham,",PL,"West Ham United, Arsenal",M
+99,Alan Ball Jr.,Ball,"CM, RM",8,England,72,0,74,66,TRUE,"WC, ","First Division, NASL","Blackpool, Everton, Arsenal, Southampton, Philadelphia Fury, Vancouver Whitecaps, Bristol Rovers",M
+100,Glenn Hoddle,Hoddle,CM,8,England,53,0,86,32,TRUE,fft-goat,"First Division, Ligue 1, PL","Tottenham Hotspur, Monaco, Swindon Town, Chelsea",M
+101,Theo Walcott,Walcott,"RM, ST",8,England,47,1,78,16,FALSE,,PL,"Southampton, Arsenal, Everton",M
+102,Daniel Sturridge,Sturridge,"ST, RM",8,England,26,0,84,12,FALSE,chem-sturridgesuarezsterling,"PL, Super Lig, A-League","Manchester City, Chelsea, Bolton Wanderers, Liverpool, West Bromwich Albion, Trabzonspor, Perth Glory",M
+103,Billy Bassett,Bassett,RM,8,England,16,0,83,16,FALSE,,First Division,West Bromwich Albion,M
+104,Bob Kelly,B. Kelly,"ST, CM",8,England,14,0,82,20,FALSE,", ",First Division,"Burnley, Sunderland, Huddersfield Town, Preston North End, Carlisle United",M
+105,Ivor Broadis,Broadis,"ST, CM",8,England,14,0,81,22,FALSE,", ",First Division,"Carlisle United, Sunderland, Manchester City, Newcastle United, Queen of the South",M
+106,Derek Kevan,Kevan,ST,8,England,14,0,84,14,FALSE,,First Division,"Bradford Park Avenue, West Bromwich Albion, Chelsea, Manchester City, Crystal Palace, Peterborough United, Luton Town, Stockport County",M
+107,Johnny Byrne,J. Byrne,ST,8,England,11,1,82,16,FALSE,,First Division,"Crystal Palace, West Ham United, Fulham",M
+108,George Holley,Holley,ST,8,England,10,0,84,14,FALSE,,First Division,"Sunderland, Brighton",M
+109,Kerry Davis,K. Davis,ST,8,England,90,3,93,16,FALSE,", fft-goat, ","WPL, Serie A Femminile","Crewe Alexandra, Lazio, Trani, Napoli, Croydon",F
+110,Karen Farley,Farley,ST,8,England,11,0,82,14,FALSE,", ","WPL, Damallsvenskan","Millwall Lionesses, Hammarby, Tyreso",F
+111,Katie Chapman,Chapman,CM,8,England,94,0,64,84,FALSE,", ","WPL, WPS, WSL","Millwall Lionesses, Fulham, Charlton Athletic, Arsenal, Chicago Red Stars, Chelsea",F
+112,Jordan Nobbs,Nobbs,"CM, RM",8,England,71,0,79,68,FALSE,", ","WPL, WSL, WSL 2","Sunderland, Arsenal, Aston Villa, Newcastle United",F
+113,Harry Maguire,Maguire,CB,7,England,66,0,35,83,FALSE,"chem-stonesmaguire, ",PL,"Sheffield United, Hull City, Wigan Athletic, Leicester City, Manchester United",M
+114,Emile Heskey,Heskey,ST,7,England,62,0,68,28,FALSE,"chem-owenheskey,","PL, A-League","Leicester City, Liverpool, Birmingham City, Wigan Athletic, Aston Villa, Newcastle Jets, Bolton Wanderers",M
+115,Steve Coppell,Coppell,RM,7,England,42,0,79,26,TRUE,,First Division,"Tranmere Rovers, Manchester United",M
+116,Ashley Young,A. Young,"LM, RM, LB, RB",7,England,39,0,74,66,FALSE,,"PL, Serie A","Watford, Aston Villa, Manchester United, Inter Milan, Everton, Ipswich Town",M
+117,Alex Oxlade-Chamberlain,Oxlade-Chamberlain,"CM, RM",7,England,35,0,75,44,FALSE,", Chamberlainfam, ","PL, Super Lig, SPL","Southampton, Arsenal, Liverpool, Besiktas, Celtic",M
+118,Darren Anderton,Anderton,"RM, CM",7,England,30,0,78,36,FALSE,,PL,"Portsmouth, Tottenham Hotspur, Birmingham City, Wolverhampton Wanderers, Bournemouth",M
+119,Anthony Gordon,Gordon,"LM, RM, ST",7,England,30,0,83,28,FALSE,,"PL, La Liga","Everton, Preston North End, Newcastle United, Barcelona",M
+120,Sammy Crooks,Crooks,RM,7,England,26,0,80,20,FALSE,,First Division,Derby County,M
+121,Robbie Fowler,Fowler,ST,7,England,26,0,95,4,FALSE,", chem-fowlerowen, fft-plgoat, ",PL,"Liverpool, Leeds United, Manchester City, Cardiff City, Blackburn Rovers",M
+122,Jamie Vardy,Vardy,"ST, RM",7,England,26,0,90,16,FALSE,"chem-vardymahrez, chem-okavardy, fft-plgoat","PL, Serie A","FC Halifax Town, Fleetwood Town, Leicester City, Cremonense, Burnley",M
+123,Ollie Watkins,Watkins,ST,7,England,24,0,84,20,FALSE,,"PL, Saudi Pro League","Exeter City, Weston-super-Mare, Brentford, Aston Villa, Al-Hilal",M
+124,John Connelly,Connelly,"RM, LM",7,England,20,0,80,20,FALSE,"WC, ",First Division,"Burnley, Manchester United, Blackburn Rovers, Bury",M
+125,Terry Paine,Paine,RM,7,England,19,1,79,22,FALSE,"WC, ",First Division,"Southampton, Hereford United",M
+126,Raich Carter,Carter,"CM, ST",7,England,13,0,89,24,FALSE,fft-goat,First Division,"Sunderland, Derby County, Hull City, Cork Athletic",M
+127,Joe Bradford,Bradford,ST,7,England,12,0,86,12,FALSE,,First Division,"Birmingham City, Bristol City",M
+128,Karen Burke,Burke,"LM, LB, CM",7,England,72,0,68,74,FALSE,,WPL,"Liverpool, Knowsley United, Doncaster Belles, Leeds United, Blackburn Rovers",F
+129,Vicky Exley,Exley,"CM, ST",7,England,52,0,77,54,FALSE,,WPL,"Sheffield Wednesday, Doncaster Rovers Belles",F
+130,Alex Greenwood,A. Greenwood,"CB, LB",7,England,113,0,56,90,FALSE,"EURO, ","WPL, WSL, Division 1 Feminine","Everton, Notts County, Liverpool, Manchester United, Lyon, Manchester City",F
+131,Aggie Beever-Jones,Beever-Jones,"ST, RM, LM",7,England,16,1,82,22,FALSE,EURO,WSL,"Chelsea, Bristol City, Everton",F
+132,John Terry,Terry,CB,6,England,78,0,30,95,FALSE,"chem-terryferdinand, chem-terrycole, fft-plgoat, ",PL,"Chelsea, Nottingham Forest, Aston Villa",M
+133,Chris Waddle,Waddle,"RM, LM",6,England,62,0,84,22,FALSE,,"First Division, Ligue 1, PL, SPL","Newcastle United, Tottenham Hotspur, Marseille, Sheffield Wednesday, Falkirk, Bradford City, Sunderland, Burnley",M
+134,Shaun Wright-Phillips,Wright-Phillips,RM,6,England,36,0,75,20,FALSE,"Wrightfam, ","PL, MLS","Manchester City, Chelsea, Queens Park Rangers, New York Red Bulls",M
+135,Jack Charlton,J. Charlton,CB,6,England,35,0,28,90,FALSE,"WC, Charltonfam, ",First Division,Leeds United,M
+136,Ross Barkley,Barkley,CM,6,England,33,0,76,45,FALSE,,"PL, Ligue 1","Everton, Sheffield Wednesday, Leeds United, Chelsea, Aston Villa, Nice, Luton Town",M
+137,Jesse Lingard,Lingard,"CM, RM, LM",6,England,32,0,75,32,FALSE,,"PL, K League 1, Brasileirao","Manchester United, Leicester City, Birmingham City, Brighton, Derby County, West Ham United, Nottingham Forest, FC Seoul, Corinthians",M
+138,Darius Vassell,Vassell,"ST, RM",6,England,22,0,74,16,FALSE,", ","PL, Super Lig","Aston Villa, Manchester City, Ankaragucu, Leicester City",M
+139,Malcolm Macdonald,Macdonald,ST,6,England,14,1,88,14,FALSE,",",First Division,"Fulham, Luton Town, Newcastle United, Arsenal, Djurgardens IF",M
+140,Jimmy Mullen,Mullen,LM,6,England,12,0,79,20,FALSE,", ",First Division,Wolverhampton Wanderers,M
+141,David Johnson,D. Johnson,ST,6,England,8,0,83,14,FALSE,",","First Division, NASL","Everton, Ipswich Town, Liverpool, Barnsley, Manchester City, Tulsa Roughnecks, Preston North End",M
+142,Casey Stoney,Stoney,"CB, LB",6,England,130,0,28,90,FALSE,"fft-goat, ","WPL, WSL","Arsenal, Charlton Athletic, Chelsea, Lincoln Ladies, Liverpool",F
+143,Danielle Carter,D. Carter,"ST, RM",6,England,4,2,80,18,FALSE,,"WPL, WSL","Arsenal, Reading, Brighton, London City Lionesses",F
+144,Izzy Christiansen,Christiansen,CM,6,England,31,0,77,58,FALSE,,"WPL, WSL, Division 1 Feminine","Everton, Birmingham City, Manchester City, Lyon",F
+145,Millie Bright,Bright,CB,6,England,88,0,38,92,FALSE,"EURO, chem-brightwilliamson,, ","WPL, WSL","Doncaster Rovers Belles, Leeds United, Chelsea",F
+146,Stuart Pearce,Pearce,LB,5,England,78,0,45,87,TRUE,",","First Division, PL","Coventry City, Nottingham Forest, Newcastle United, West Ham United, Manchester City",M
+147,Tony Adams,Adams,CB,5,England,66,0,28,93,TRUE,"chem-campbelladams, chem-seamanadams, fft-plgoat, ","First Division, PL",Arsenal,M
+148,Gary Cahill,Cahill,CB,5,England,61,0,28,84,FALSE,,PL,"Aston Villa, Burnley, Sheffield United, Bolton Wanderers, Chelsea, Crystal Palace, Bournemouth",M
+149,Phil Neal,Neal,RB,5,England,50,0,38,86,TRUE,,First Division,"Northampton Town, Liverpool, Bolton Wanderers",M
+150,Trevor Brooking,Brooking,"CM, LM",5,England,47,0,83,42,TRUE,,First Division,West Ham United,M
+151,Mason Mount,Mount,"CM, LM, RM",5,England,36,0,76,46,FALSE,,"Eredivisie, PL","Chelsea, Vitesse, Derby County, Manchester United",M
+152,Duncan Edwards,D. Edwards,"CM, LB, ST",5,England,18,0,82,88,FALSE,"fft-goat,, ",First Division,Manchester United,M
+153,Les Ferdinand,L. Ferdinand,ST,5,England,17,0,80,4,FALSE,"Ferdinandfamchem-shearerferdinand, fft-plgoat, ","PL, Super Lig","Queens Park Rangers, Newcastle United, Tottenham Hotspur, West Ham United, Leicester City, Bolton Wanderers",M
+154,Stuart Pearson,Pearson,ST,5,England,15,0,80,14,FALSE,", ",First Division,"Hull City, Manchester United, West Ham United",M
+155,Bob Latchford,Latchford,ST,5,England,12,0,85,14,FALSE,,"First Division, Eredivisie","Birmingham City, Everton, Swansea City, NAC Breda, Coventry City, Lincoln City, Newport County",M
+156,Jody Handley,Handley,"RM, ST",5,England,38,0,76,24,FALSE,", ",WPL,"Shrewsbury Town, Wolverhampton Wanderers, Liverpool, Everton, Doncaster Belles",F
+157,Leah Williamson,Williamson,"CB, CM",5,England,69,0,52,92,FALSE,"EURO, chem-brightwilliamson",WSL,Arsenal,F
+158,Jess Park,Park,"RM, CM",5,England,28,0,80,34,FALSE,EURO,WSL,"Manchester City, Everton, Manchester United",F
+159,David Watson,D. Watson,CB,4,England,65,0,22,85,FALSE,,"First Division, Bundesliga, NASL","Rotherham United, Sunderland, Manchester City, Werder Bremen, Southampton, Stoke City, Vancouver Whitecaps",M
+160,Phil Foden,Foden,"RM, LM, CM",4,England,49,0,89,28,FALSE,", fft-plgoatfalsenine, ",PL,Manchester City,M
+161,Jack Grealish,Grealish,"LM, CM",4,England,39,0,81,22,FALSE,,PL,"Aston Villa, Notts County, Manchester City, Everton",M
+162,Trent Alexander-Arnold,Alexander-Arnold,"RB, CM",4,England,37,0,76,68,FALSE,fft-plgoat,"PL, La Liga","Liverpool, Real Madrid",M
+163,Trevor Steven,Steven,"RM, CM",4,England,36,0,77,34,FALSE,,"First Division, SPL, Ligue 1","Burnley, Everton, Rangers, Marseille",M
+164,Neil Webb,Webb,CM,4,England,26,0,72,56,FALSE,", ","First Division, PL","Reading, Portsmouth, Nottingham Forest, Manchester United, Swindon Town, Grimsby Town",M
+165,Nick Barmby,Barmby,"LM, RM, CM",4,England,23,0,75,30,FALSE,,PL,"Tottenham Hotspur, Middlesbrough, Everton, Liverpool, Leeds United, Nottingham Forest, Hull City",M
+166,Peter Barnes,P. Barnes,"LM, RM",4,England,22,0,78,18,FALSE,,"First Division, La Liga, Primeira Liga","Manchester City, West Bromwich Albion, Leeds United, Real Betis, Coventry City, Manchester United, Sporting CP, Wimbledon, Hull City, Bolton Wanderers, Sunderland",M
+167,Bobby Robson,Bob. Robson,"CM, ST",4,England,20,0,72,56,TRUE,,"First Division, NASL","Fulham, West Bromwich Albion, Vancouver Royals",M
+168,Dominic Calvert-Lewin,Calvert-Lewin,ST,4,England,15,0,79,18,FALSE,", ",PL,"Sheffield United, Northampton Town, Everton, Leeds United",M
+169,Len Goulden,Goulden,"CM, LM, ST",4,England,14,0,78,24,FALSE,,First Division,"Leyton Orient, West Ham United, Chelsea",M
+170,Steve Bull,Bull,ST,4,England,13,0,84,12,FALSE,", ,, ",Football League,"West Bromwich Albion, Wolverhampton Wanderers, Hereford United",M
+171,Darren Bent,Bent,ST,4,England,13,0,82,8,FALSE,", fft-plgoat",PL,"Ipswich Town, Charlton Athletic, Tottenham Hotspur, Sunderland, Aston Villa, Fulham, Brighton, Derby County, Burton Albion",M
+172,Kerry Dixon,K. Dixon,ST,4,England,8,0,85,14,FALSE,,"First Division, PL","Reading, Chelsea, Southampton, Luton Town, Millwall, Watford, Doncaster Rovers",M
+173,Clare Taylor,C. Taylor,"CB, CM",4,England,32,0,34,84,FALSE,", ",WPL,"Bronte, Knowsley United, Liverpool",F
+174,Hope Powell,H. Powell,"CM, ST",4,England,72,0,82,42,FALSE,,WPL,"Millwall Lionesses, Friends of Fulham, Bromley Borough, Croydon",F
+175,Jo Broadhurst,Broadhurst,"CM, ST",4,England,28,1,75,48,FALSE,,WPL,"Sheffield Wednesday, Doncaster Belles, Arsenal, Croydon",F
+176,Angela Banks,A. Banks,ST,4,England,18,0,78,14,FALSE,", ",WPL,"Croydon, Arsenal, Fulham",F
+177,Emily Westwood,Westwood,CM,4,England,32,0,68,66,FALSE,,"WPL, WSL","Wolverhampton Wanderers, Everton, Birmingham City",F
+178,Natasha Dowie,Dowie,ST,4,England,14,0,81,16,FALSE,,"WPL, WSL, NWSL, A-League Women, Serie A Femminile","Fulham, Charlton Athletic, Everton, Barnet, Liverpool, Doncaster Rovers Belles, Melbourne Victory, Boston Breakers, Linkoping, AC Milan, Reading",F
+179,Rachel Williams,R. Williams,"ST, CM",4,England,15,0,79,28,FALSE,,"WPL, WSL, WSL 2","Leicester City, Doncaster Belles, Birmingham City, Chelsea, Notts County, Tottenham Hotspur, Manchester United, Burnley",F
+180,Billy Wright,B. Wright,"CB, CM",3,England,105,0,20,93,FALSE,"fft-goat,",First Division,Wolverhampton Wanderers,M
+181,John Stones,Stones,"CB, CM",3,England,94,0,36,87,FALSE,"chem-stoneswalker, chem-stonesmaguire, ",PL,"Barnsley, Everton, Manchester City",M
+182,Jordan Henderson,J. Henderson,"CM, RM",3,England,91,0,58,78,FALSE,,"PL, Saudi Pro League, Eredivisie","Sunderland, Coventry City, Liverpool, Al-Ettifaq, Ajax, Brentford",M
+183,Ray Wilkins,Wilkins,CM,3,England,84,0,64,68,TRUE,,"First Division, Serie A, Ligue 1, SPL, PL","Chelsea, Manchester United, AC Milan, PSG, Rangers, Queens Park Rangers, Crystal Palace, Hibernian, Millwall, Leyton Orient",M
+184,Rio Ferdinand,R. Ferdinand,CB,3,England,81,0,24,94,FALSE,"Ferdinandfam, chem-terryferdinand, fft-plgoat",PL,"West Ham United, Bournemouth, Leeds United, Manchester United, Queens Park Rangers",M
+185,Terry Butcher,Butcher,CB,3,England,77,0,22,88,FALSE,"chem-shiltonbutcher,","First Division, SPL","Ipswich Town, Rangers, Coventry City, Sunderland",M
+186,Gareth Barry,Barry,"CM, LB",3,England,53,0,52,82,FALSE,"fft-plgoat, ",PL,"Aston Villa, Manchester City, Everton, West Bromwich Albion",M
+187,Eric Dier,Dier,"CB, CM",3,England,49,0,42,80,FALSE,,"Primeira Liga, PL, Bundesliga, Ligue 1","Sporting CP, Tottenham Hotspur, Bayern Munich, Monaco",M
+188,Phil Jagielka,Jagielka,CB,3,England,40,0,25,83,FALSE,,PL,"Sheffield United, Everton, Derby County, Stoke City",M
+189,Steve McManaman,McManaman,"RM, LM, CM",3,England,37,0,83,24,FALSE,,"First Division, PL, La Liga","Liverpool, Real Madrid, Manchester City",M
+190,Dele Alli,Alli,"CM, ST",3,England,37,0,81,30,FALSE,", chem-allikane, ","PL, Super Lig, Serie A","MK Dons, Tottenham Hotspur, Everton, Besiktas, Como",M
+191,Adam Lallana,Lallana,"CM, LM, RM",3,England,34,0,76,42,FALSE,,PL,"Southampton, Bournemouth, Liverpool, Brighton",M
+192,Luke Shaw,Shaw,"LB, CB",3,England,34,0,44,83,FALSE,,PL,"Southampton, Manchester United",M
+193,Alf Ramsey,Ramsey,RB,3,England,32,0,32,85,FALSE,,First Division,"Southampton, Tottenham Hotspur",M
+194,Ezri Konsa,Konsa,"CB, RB",3,England,31,0,26,85,FALSE,,PL,"Charlton Athletic, Brentford, Aston Villa, Arsenal",M
+195,Morgan Rogers,Rogers,"CM, LM, ST",3,England,28,0,81,34,FALSE,,PL,"Lincoln City, Blackpool, Bournemouth, Middlesbrough, Aston Villa, Chelsea",M
+196,Terry McDermott,McDermott,CM,3,England,25,0,76,58,FALSE,,"First Division, Cypriot First Division","Bury, Newcastle United, Liverpool, Cork City, APOEL",M
+197,Eberechi Eze,Eze,"CM, LM",3,England,25,0,82,28,FALSE,,PL,"Queens Park Rangers, Wycombe Wanderers, Crystal Palace, Arsenal",M
+198,Jadon Sancho,Sancho,"LM, RM",3,England,23,0,79,18,FALSE,", ","Bundesliga, PL","Borussia Dortmund, Manchester United, Chelsea, Aston Villa",M
+199,Paul Merson,Merson,"CM, RM, ST",3,England,21,0,82,24,FALSE,,"First Division, PL","Arsenal, Brentford, Middlesbrough, Aston Villa, Portsmouth, Walsall",M
+200,Tony Currie,Currie,CM,3,England,17,0,82,34,FALSE,,First Division,"Watford, Sheffield United, Leeds United, Queens Park Rangers, Torquay United",M
+201,Ray Kennedy,Kennedy,"LM, CM, ST",3,England,17,0,84,48,FALSE,",, ",First Division,"Arsenal, Liverpool, Swansea City, Hartlepool United",M
+202,Ernest Needham,Needham,"LM, CM",3,England,16,0,56,84,FALSE,,First Division,Sheffield United,M
+203,Luther Blissett,Blissett,ST,3,England,14,1,81,16,FALSE,", ","First Division, Serie A","Watford, AC Milan, Bournemouth, Bury",M
+204,Andros Townsend,Townsend,"RM, LM",3,England,13,0,76,26,FALSE,", ","PL, Super Lig, Thai League 1","Tottenham Hotspur, Queens Park Rangers, Newcastle United, Crystal Palace, Everton, Luton Town, Antalyaspor, PT Prachuap",M
+205,Charlie Athersmith,Athersmith,RM,3,England,12,0,79,18,FALSE,", ",First Division,"Aston Villa, Small Heath",M
+206,Gerry Francis,G. Francis,CM,3,England,12,0,76,66,TRUE,", ",First Division,"Queens Park Rangers, Crystal Palace, Coventry City, Exeter City, Cardiff City, Swansea City, Portsmouth, Bristol Rovers",M
+207,Jock Rutherford,Rutherford,RM,3,England,11,0,78,18,FALSE,", ",First Division,"Newcastle United, Arsenal, Stoke City, Clapton Orient",M
+208,Arthur Bridgett,Bridgett,LM,3,England,11,0,78,20,FALSE,,First Division,"Stoke City, Sunderland, Port Vale",M
+209,Rickie Lambert,Lambert,ST,3,England,11,0,80,16,FALSE,", ,",PL,"Blackpool, Macclesfield Town, Stockport County, Rochdale, Bristol Rovers, Southampton, Liverpool, West Bromwich Albion, Cardiff City",M
+210,Tammy Abraham,Abraham,ST,3,England,11,0,80,16,FALSE,",","PL, Serie A, Super Lig","Chelsea, Bristol City, Swansea City, Aston Villa, Roma, AC Milan, Besiktas",M
+211,Sammy Britton,Britton,"RM, ST",3,England,65,0,76,24,FALSE,,WPL,"Bronte, Arsenal, Croydon, Everton, Leeds United",F
+212,Jo Potter,Potter,CM,3,England,35,0,68,70,FALSE,,"WPL, WSL","Sheffield Wednesday, Birmingham City, Arsenal, Charlton Athletic, Everton, Leicester City, Notts County, Reading",F
+213,Grace Clinton,Clinton,CM,3,England,17,0,78,58,FALSE,"EURO, ",WSL,"Everton, Manchester United, Bristol City, Tottenham Hotspur, Manchester City",F
+214,Michelle Agyemang,Agyemang,ST,3,England,7,0,79,18,FALSE,"EURO, ,",WSL,"Arsenal, Watford, Brighton",F
+215,Jess Carter,J. Carter,"CB, LB, RB",3,England,56,0,32,86,FALSE,"EURO,, ","WSL, NWSL","Birmingham City, Chelsea, Gotham FC",F
+216,Bobby Moore,Moore,CB,2,England,108,0,25,99,FALSE,"WC, chem-moorebanks, chem-moorehurstpeters, fft-goat, ","First Division, NASL","West Ham United, Fulham, San Antonio Thunder, Seattle Sounders",M
+217,Gareth Southgate,Southgate,"CB, CM",2,England,57,0,24,83,TRUE,,"First Division, PL","Crystal Palace, Aston Villa, Middlesbrough",M
+218,Paul Ince,Ince,CM,2,England,53,0,54,85,TRUE,,"First Division, PL, Serie A","West Ham United, Manchester United, Inter Milan, Liverpool, Middlesbrough, Wolverhampton Wanderers",M
+219,Martin Keown,Keown,CB,2,England,43,0,18,87,FALSE,"chem-campbelladams, fft-plgoat,","First Division, PL","Arsenal, Brighton, Aston Villa, Everton, Leicester City, Reading",M
+220,Jack Wilshere,Wilshere,CM,2,England,34,0,75,52,FALSE,,"PL, Superliga","Arsenal, Bolton Wanderers, Bournemouth, West Ham United, AGF",M
+221,Viv Anderson,V. Anderson,"RB, CB",2,England,30,0,34,84,FALSE,,"First Division, PL","Nottingham Forest, Arsenal, Manchester United, Sheffield Wednesday, Barnsley, Middlesbrough",M
+222,Norman Hunter,Hunter,CB,2,England,28,0,24,88,FALSE,"WC, chem-charltonhunter,","First Division, NASL","Leeds United, Bristol City, Barnsley",M
+223,Billy Wedlock,Wedlock,"CM, CB",2,England,26,0,34,84,FALSE,", ",First Division,Bristol City,M
+224,Rob Lee,R. Lee,"CM, RM",2,England,21,0,75,62,FALSE,,"First Division, PL","Charlton Athletic, Newcastle United, Derby County, West Ham United, Oldham Athletic, Wycombe Wanderers",M
+225,Ledley King,King,CB,2,England,21,0,22,89,FALSE,fft-plgoat,PL,Tottenham Hotspur,M
+226,Matthew Upson,Upson,CB,2,England,21,0,22,80,FALSE,,PL,"Luton Town, Arsenal, Nottingham Forest, Crystal Palace, Reading, Birmingham City, West Ham United, Stoke City, Brighton, Leicester City, MK Dons",M
+227,Norman Bailey,Bailey,CM,2,England,19,0,36,83,FALSE,", ",Amateur,"Clapham Rovers, Old Westminsters, Corinthian",M
+228,George Eastham,Eastham,"CM, ST",2,England,19,0,76,34,FALSE,"WC, ",First Division,"Ards, Newcastle United, Arsenal, Stoke City",M
+229,Tyrone Mings,Mings,"CB, LB",2,England,18,0,24,80,FALSE,", ",PL,"Yate Town, Chippenham Town, Ipswich Town, Bournemouth, Aston Villa",M
+230,Sammy Lee,S. Lee,"CM, RM",2,England,14,0,68,72,TRUE,,"First Division, La Liga","Liverpool, Queens Park Rangers, Osasuna, Southampton, Bolton Wanderers",M
+231,Cole Palmer,C. Palmer,"RM, CM",2,England,14,0,91,24,FALSE,", ",PL,"Manchester City, Chelsea",M
+232,Alan Smith,A. M. Smith,ST,2,England,13,0,85,14,FALSE,,"First Division, PL","Leicester City, Arsenal",M
+233,James Ward-Prowse,Ward-Prowse,"CM, RM",2,England,11,0,76,62,FALSE,fft-plgoat,PL,"Southampton, West Ham United, Nottingham Forest",M
+234,Joe Royle,Royle,ST,2,England,6,0,83,16,TRUE,,First Division,"Everton, Manchester City, Bristol City, Norwich City",M
+235,Frank Worthington,Worthington,ST,2,England,8,0,86,12,FALSE,,"First Division, NASL","Huddersfield Town, Leicester City, Bolton Wanderers, Philadelphia Fury, Birmingham City, Leeds United, Sunderland, Southampton, Brighton, Tranmere Rovers, Preston North End, Stockport County",M
+236,Dennis Tueart,Tueart,"LM, RM, ST",2,England,6,0,82,20,FALSE,,"First Division, NASL","Sunderland, Manchester City, New York Cosmos, Stoke City, Burnley",M
+237,Peter Taylor,P. Taylor,"LM, RM",2,England,4,0,77,20,TRUE,,First Division,"Southend United, Crystal Palace, Tottenham Hotspur, Leyton Orient, Oldham Athletic, Exeter City",M
+238,Steve Stone,Stone,RM,2,England,9,0,74,46,FALSE,", ",PL,"Nottingham Forest, Aston Villa, Portsmouth, Leeds United",M
+239,Kieran Richardson,Kie. Richardson,"LM, LB, CM",2,England,8,0,70,58,FALSE,", ",PL,"Manchester United, West Bromwich Albion, Sunderland, Fulham, Aston Villa, Cardiff City",M
+240,Andy Carroll,Carroll,ST,2,England,9,0,79,22,FALSE,,"PL, Ligue 2","Newcastle United, Preston North End, Liverpool, West Ham United, Reading, West Bromwich Albion, Amiens, Bordeaux, Dagenham & Redbridge",M
+241,Callum Wilson,C. Wilson,ST,2,England,9,0,82,14,FALSE,,PL,"Coventry City, Kettering Town, Tamworth, Bournemouth, Newcastle United, West Ham United, Brentford",M
+242,Ben White,White,"RB, CB",2,England,8,0,44,84,FALSE,"chem-sakawhite, ,",PL,"Brighton, Newport County, Peterborough United, Leeds United, Arsenal",M
+243,Gail Borman,Borman,"ST, RM",2,England,22,0,78,18,FALSE,,WPL,Doncaster Belles,F
+244,Laura Bassett,L. Bassett,"CB, RB",2,England,63,0,22,83,FALSE,", ","WPL, WSL, A-League Women","Coventry City, Birmingham City, Arsenal, Leeds Carnegie, Chelsea, Notts County, Canberra United",F
+245,Gemma Davison,Davison,"RM, LM",2,England,17,0,79,20,FALSE,,"WPL, WPS, WSL","Arsenal, New York Magic, Chicago Red Stars, Buffalo Flash, Western New York Flash, Liverpool, Chelsea, Reading, Tottenham Hotspur, Aston Villa, Watford",F
+246,Anita Asante,Asante,"CB, CM",2,England,71,0,38,85,FALSE,", ","WPL, WPS, Damallsvenskan, WSL","Arsenal, Chelsea, Sky Blue FC, Saint Louis Athletica, Chicago Red Stars, Washington Freedom, Goteborg, Rosengard, Aston Villa",F
+247,Lucy Staniforth,Staniforth,CM,2,England,17,0,74,54,FALSE,", ","WPL, WSL","Sunderland, Lincoln Ladies, Bristol Academy, Liverpool, Birmingham City, Manchester United, Aston Villa",F
+248,Keira Walsh,K. Walsh,CM,2,England,105,0,64,89,FALSE,"EURO, chem-bronzewalsh, fft-goat, ","WSL, Liga F","Blackburn Rovers, Manchester City, Barcelona, Chelsea",F
+249,Kyle Walker,K. Walker,"RB, CB",1,England,96,0,34,88,FALSE,"chem-stoneswalker, fft-plgoat","PL, Serie A","Sheffield United, Northampton Town, Tottenham Hotspur, Queens Park Rangers, Aston Villa, Manchester City, AC Milan, Burnley",M
+250,Kenny Sansom,Sansom,LB,1,England,86,0,28,84,FALSE,,"First Division, PL","Crystal Palace, Arsenal, Newcastle United, Queens Park Rangers, Coventry City, Everton, Brentford, Watford",M
+251,Sol Campbell,Campbell,CB,1,England,73,0,22,91,FALSE,"chem-campbelladams, fft-plgoat",PL,"Tottenham Hotspur, Arsenal, Portsmouth, Notts County, Newcastle United",M
+252,Emlyn Hughes,Hughes,"CB, LB, CM",1,England,62,0,38,86,FALSE,,First Division,"Blackpool, Liverpool, Wolverhampton Wanderers, Rotherham United, Hull City, Mansfield Town, Swansea City",M
+253,James Milner,Milner,"CM, RM, LM, LB",1,England,61,0,65,75,FALSE,", fft-plgoat, ",PL,"Leeds United, Swindon Town, Newcastle United, Aston Villa, Manchester City, Liverpool, Brighton",M
+254,Glen Johnson,G. Johnson,RB,1,England,54,0,42,77,FALSE,,PL,"West Ham United, Millwall, Chelsea, Portsmouth, Liverpool, Stoke City",M
+255,Kieran Trippier,Trippier,"RB, LB",1,England,54,0,48,81,FALSE,,"PL, La Liga","Manchester City, Barnsley, Burnley, Tottenham Hotspur, Atletico Madrid, Newcastle United",M
+256,Mark Wright,M. Wright,CB,1,England,45,0,24,85,FALSE,,"First Division, PL","Oxford United, Southampton, Derby County, Liverpool",M
+257,Phil Thompson,P. Thompson,CB,1,England,42,0,20,86,TRUE,,First Division,"Liverpool, Sheffield United",M
+258,Marc Guéhi,Guéhi,CB,1,England,41,0,24,86,FALSE,,PL,"Chelsea, Swansea City, Crystal Palace, Manchester City",M
+259,Graeme Le Saux,Le Saux,"LB, LM",1,England,36,0,48,80,FALSE,,"First Division, PL","Chelsea, Blackburn Rovers, Southampton",M
+260,Wayne Bridge,Bridge,LB,1,England,36,0,38,79,FALSE,,PL,"Southampton, Chelsea, Fulham, Manchester City, West Ham United, Sunderland, Brighton, Reading",M
+261,Alan Mullery,Mullery,CM,1,England,35,0,55,79,FALSE,,First Division,"Fulham, Tottenham Hotspur",M
+262,Chris Smalling,Smalling,CB,1,England,31,0,22,83,FALSE,,"PL, Serie A, Saudi Pro League, Primeira Liga","Fulham, Manchester United, Roma, Al-Fayha, Porto",M
+263,Kalvin Phillips,Kal. Phillips,CM,1,England,31,0,48,78,FALSE,,PL,"Leeds United, Manchester City, West Ham United, Ipswich Town, Sheffield United",M
+264,Leighton Baines,Baines,LB,1,England,30,0,58,82,FALSE,"fft-plgoat, ",PL,"Wigan Athletic, Everton",M
+265,Reece James,R. James,"RB, CB, CM",1,England,29,0,64,85,FALSE,,PL,"Chelsea, Wigan Athletic",M
+266,Nobby Stiles,Stiles,CM,1,England,28,0,32,88,FALSE,"WC,",First Division,"Manchester United, Middlesbrough, Preston North End",M
+267,Joleon Lescott,Lescott,"CB, LB",1,England,26,0,26,83,FALSE,,"PL, Super League Greece","Wolverhampton Wanderers, Everton, Manchester City, West Bromwich Albion, Aston Villa, AEK Athens, Sunderland",M
+268,Wes Brown,Brown,"CB, RB",1,England,23,0,22,82,FALSE,", ","PL, ISL","Manchester United, Sunderland, Blackburn Rovers, Kerala Blasters",M
+269,Lee Dixon,L. Dixon,RB,1,England,22,0,34,86,FALSE,"chem-seamanadams, fft-plgoat, ","First Division, PL","Burnley, Chester City, Bury, Stoke City, Arsenal",M
+270,Conor Gallagher,Gallagher,CM,1,England,22,0,68,74,FALSE,", ","PL, La Liga","Chelsea, Charlton Athletic, Swansea City, West Bromwich Albion, Crystal Palace, Atletico Madrid, Tottenham Hotspur",M
+271,Jarrod Bowen,Bowen,"RM, ST",1,England,22,0,82,28,FALSE,", ",PL,"Hereford United, Hull City, West Ham United",M
+272,Dennis Wise,Wise,"CM, RM",1,England,21,0,66,75,FALSE,", ","First Division, PL","Wimbledon, Chelsea, Leicester City, Millwall, Southampton, Coventry City",M
+273,Jermaine Jenas,Jenas,CM,1,England,21,0,68,60,FALSE,,PL,"Nottingham Forest, Newcastle United, Tottenham Hotspur, Aston Villa, Queens Park Rangers",M
+274,Ben Chilwell,Chilwell,LB,1,England,21,0,52,79,FALSE,", ",PL,"Leicester City, Huddersfield Town, Chelsea, Crystal Palace",M
+275,Ryan Bertrand,Bertrand,LB,1,England,19,0,42,78,FALSE,", ",PL,"Chelsea, Bournemouth, Oldham Athletic, Norwich City, Reading, Nottingham Forest, Aston Villa, Southampton, Leicester City",M
+276,Carlton Palmer,Carl. Palmer,"CM, CB",1,England,18,0,42,77,FALSE,", ","First Division, PL","West Bromwich Albion, Sheffield Wednesday, Leeds United, Southampton, Nottingham Forest, Coventry City, Watford, Sheffield United, Stockport County, Dublin City",M
+277,Jamie Redknapp,Redknapp,CM,1,England,17,0,72,56,FALSE,,"First Division, PL","Bournemouth, Liverpool, Tottenham Hotspur, Southampton",M
+278,Gary Mabbutt,Mabbutt,"CB, CM",1,England,16,0,34,83,FALSE,,"First Division, PL","Bristol Rovers, Tottenham Hotspur",M
+279,Noni Madueke,Madueke,"RM, LM",1,England,16,0,79,20,FALSE,,"Eredivisie, PL","PSV Eindhoven, Chelsea, Arsenal",M
+280,Andy Cole,A. Cole,ST,1,England,15,0,87,6,FALSE,", chem-coleyorke, fft-plgoat, ",PL,"Newcastle United, Manchester United, Blackburn Rovers, Fulham, Manchester City, Portsmouth, Sunderland, Nottingham Forest, Burnley",M
+281,Micah Richards,Richards,"RB, CB",1,England,13,0,38,80,FALSE,,"PL, Serie A","Manchester City, Fiorentina, Aston Villa",M
+282,Michael Keane,M. Keane,CB,1,England,12,0,28,79,FALSE,", ",PL,"Manchester United, Leicester City, Derby County, Blackburn Rovers, Burnley, Everton",M
+283,Myles Lewis-Skelly,Lewis-Skelly,"LB, CM",1,England,11,0,56,80,FALSE,", ,",PL,Arsenal,M
+284,Harry Winks,Winks,CM,1,England,10,0,56,68,FALSE,,"PL, Serie A","Tottenham Hotspur, Sampdoria, Leicester City, Cagliari",M
+285,Conor Coady,Coady,"CB, CM",1,England,10,0,24,79,FALSE,,PL,"Liverpool, Sheffield United, Huddersfield Town, Wolverhampton Wanderers, Everton, Leicester City, Wrexham",M
+286,Ivan Toney,Toney,ST,1,England,10,0,84,20,FALSE,", ,","PL, Saudi Pro League","Northampton Town, Newcastle United, Barnsley, Shrewsbury Town, Scunthorpe United, Wigan Athletic, Peterborough United, Brentford, Al-Ahli",M
+287,Mike Summerbee,Summerbee,"RM, ST",1,England,8,0,81,24,FALSE,"chem-bellleesummerbee, ,, ",First Division,"Swindon Town, Manchester City, Burnley, Blackpool, Stockport County",M
+288,Stan Bowles,Bowles,"CM, ST, RM",1,England,5,0,84,18,FALSE,,First Division,"Manchester City, Bury, Crewe Alexandra, Carlisle United, Queens Park Rangers, Nottingham Forest, Leyton Orient, Brentford",M
+289,Mark Chamberlain,Chamberlain,"RM, LM",1,England,8,0,77,22,FALSE,"Chamberlainfam, ",First Division,"Port Vale, Stoke City, Sheffield Wednesday, Portsmouth, Brighton, Exeter City",M
+290,Paul Walsh,Walsh,"ST, RM",1,England,5,0,80,16,FALSE,", ","First Division, PL","Charlton Athletic, Luton Town, Liverpool, Tottenham Hotspur, Queens Park Rangers, Portsmouth, Manchester City",M
+291,Ugo Ehiogu,Ehiogu,CB,1,England,4,0,22,82,FALSE,"chem-southgateehiogu,","First Division, PL, SPL","West Bromwich Albion, Aston Villa, Middlesbrough, Leeds United, Rangers, Sheffield United",M
+292,Danny Murphy,Murphy,CM,1,England,9,0,75,62,FALSE,", ",PL,"Crewe Alexandra, Liverpool, Charlton Athletic, Tottenham Hotspur, Fulham, Blackburn Rovers",M
+293,Curtis Jones,C. Jones,"CM, LM",1,England,6,0,72,66,FALSE,,PL,Liverpool,M
+294,Danny Ings,Ings,ST,1,England,3,0,82,18,FALSE,", ",PL,"Bournemouth, Dorchester Town, Burnley, Liverpool, Southampton, Aston Villa, West Ham United, Sheffield United, Wycombe Wanderers",M
+295,Emile Smith Rowe,Smith Rowe,"CM, LM",1,England,3,0,77,32,FALSE,,"PL, Bundesliga","Arsenal, RB Leipzig, Huddersfield Town, Fulham",M
+296,Francis Jeffers,Jeffers,ST,1,England,1,0,73,10,FALSE,,"PL, SPL, A-League","Everton, Arsenal, Charlton Athletic, Rangers, Blackburn Rovers, Ipswich Town, Sheffield Wednesday, Newcastle Jets, Motherwell, Accrington Stanley",M
+297,David Nugent,Nugent,ST,1,England,1,0,75,16,FALSE,,PL,"Bury, Preston North End, Portsmouth, Burnley, Leicester City, Middlesbrough, Derby County, Tranmere Rovers",M
+298,Steven Caulker,Caulker,CB,1,England,1,0,28,77,FALSE,,"PL, SPL, Super Lig, Besta deild karla","Tottenham Hotspur, Yeovil Town, Bristol City, Swansea City, Cardiff City, Queens Park Rangers, Southampton, Liverpool, Dundee, Alanyaspor, Fenerbahce, Gaziantep, Fatih Karagumruk, Wigan Athletic, Ankara Keciorengucu, Stjarnan",M
+299,Taylor Harwood-Bellis,Harwood-Bellis,CB,1,England,1,0,26,80,FALSE,", ","PL, Belgian Pro League","Manchester City, Blackburn Rovers, Anderlecht, Stoke City, Burnley, Southampton, Aston Villa",M
+300,Marie-Anne Catterall,Catterall,"ST, RM",1,England,6,0,74,20,FALSE,,WPL,"Leasowe Pacific, Liverpool, Arsenal, Everton",F
+301,Maria Harper,Harper,CM,1,England,14,0,64,66,FALSE,,WPL,"Knowsley United, Liverpool, Croydon",F
+302,Mo Marley,Marley,CB,1,England,41,0,24,84,FALSE,", ",WPL,"Leasowe Pacific, Everton",F
+303,Kristy Moore,K. Moore,"ST, CM",1,England,14,0,74,26,FALSE,", ","WPL, Damallsvenskan","Adelaide Sensation, Croydon, Fulham, Barnet, Charlton Athletic, Pitea",F
+304,Rachel McArthur,McArthur,CM,1,England,14,0,64,68,FALSE,,WPL,"Southampton Saints, Bristol Rovers, Fulham, Bristol Academy, Leicester City",F
+305,Lindsay Johnson,L. Johnson,"LB, CB",1,England,43,0,28,81,FALSE,",","WPL, WSL","Huyton, Everton",F
+306,Sophie Bradley,Bradley,CB,1,England,28,0,22,81,FALSE,,"WPL, WSL","Leeds Carnegie, Lincoln Ladies, Notts County, Doncaster Rovers Belles, Liverpool, Sheffield United",F
+307,Jade Moore,J. Moore,CM,1,England,50,0,56,79,FALSE,", ","WPL, WSL, NWSL, Liga F","Leeds Carnegie, Birmingham City, Notts County, Reading, Orlando Pride, Atletico Madrid, Manchester United",F
+308,Gemma Bonner,Bonner,CB,1,England,12,0,26,81,FALSE,", ","WPL, WSL, NWSL","Leeds United, Chelsea, Liverpool, Manchester City, Racing Louisville, Denver Summit FC",F
+309,Demi Stokes,Stokes,LB,1,England,69,0,44,83,FALSE,EURO,"WPL, WSL, WSL 2","Sunderland, Vancouver Whitecaps, Manchester City, Newcastle United",F
+310,Melissa Lawley,Lawley,"LM, RM",1,England,12,0,74,24,FALSE,", ",WSL,"Bristol Academy, Birmingham City, Manchester City, Liverpool, Everton, Burnley",F
+311,Chioma Ubogagu,Ubogagu,"LM, ST",1,England,3,0,75,20,FALSE,", ","WSL, NWSL, Liga F","Arsenal, Houston Dash, Orlando Pride, Brisbane Roar, Real Madrid, Tottenham Hotspur, Dallas Trinity",F
+312,Lotte Wubben-Moy,Wubben-Moy,CB,1,England,19,0,28,81,FALSE,"EURO, ",WSL,Arsenal,F
+313,Lucia Kendall,Kendall,CM,1,England,7,0,72,66,FALSE,,"WSL 2, WSL","Southampton, Aston Villa",F
+314,Maya Le Tissier,M. Le Tissier,"CB, RB",1,England,16,0,38,84,FALSE,"EURO, ,",WSL,"Brighton, Manchester United",F
+315,Peter Shilton,Shilton,GK,0,England,125,0,2,97,FALSE,"fft-goat, chem-shiltonbutcher, ",First Division,"Leicester City, Stoke City, Nottingham Forest, Southampton, Derby County, Plymouth Argyle, Wimbledon, Bolton Wanderers, Leyton Orient",M
+316,Ashley Cole,Ash. Cole,LB,0,England,107,0,38,94,FALSE,"chem-terrycole, fft-plgoat, fft-goat","PL, Serie A, MLS","Arsenal, Crystal Palace, Chelsea, Roma, LA Galaxy, Derby County",M
+317,Jordan Pickford,Pickford,GK,0,England,94,0,5,86,FALSE,,PL,"Sunderland, Preston North End, Everton",M
+318,Gary Neville,G. Neville,RB,0,England,85,0,24,87,FALSE,"Nevillefam, chem-beckhamneville, fft-plgoat, ",PL,Manchester United,M
+319,David Seaman,Seaman,GK,0,England,75,0,2,91,FALSE,"chem-seamanadams, fft-plgoat","First Division, PL","Peterborough United, Birmingham City, Queens Park Rangers, Arsenal, Manchester City",M
+320,Joe Hart,Hart,GK,0,England,75,0,2,83,FALSE,,"PL, Serie A, SPL","Shrewsbury Town, Manchester City, Birmingham City, Torino, West Ham United, Burnley, Tottenham Hotspur, Celtic",M
+321,Gordon Banks,Banks,GK,0,England,73,0,2,98,FALSE,"WC, chem-moorebanks, fft-goat, ","First Division, NASL","Chesterfield, Leicester City, Stoke City, Fort Lauderdale Strikers",M
+322,Ray Wilson,R. Wilson,LB,0,England,63,0,22,89,FALSE,WC,First Division,"Huddersfield Town, Everton, Oldham Athletic, Bradford City",M
+323,Ray Clemence,Clemence,GK,0,England,61,0,1,90,TRUE,fft-goat,First Division,"Scunthorpe United, Liverpool, Tottenham Hotspur",M
+324,Des Walker,D. Walker,CB,0,England,59,0,10,87,FALSE,", ","First Division, Serie A, PL","Nottingham Forest, Sampdoria, Sheffield Wednesday",M
+325,Phil Neville,P. Neville,"LB, RB, CM",0,England,59,0,32,80,FALSE,"Nevillefam, ",PL,"Manchester United, Everton",M
+326,David James,D. James,GK,0,England,53,0,4,81,FALSE,"fft-plgoat, ","PL, ISL","Watford, Liverpool, Aston Villa, West Ham United, Manchester City, Portsmouth, Bristol City, Bournemouth, Kerala Blasters",M
+327,Jimmy Dickinson,Dickinson,CM,0,England,48,0,38,85,FALSE,,First Division,Portsmouth,M
+328,Gary Stevens,G. M. Stevens,RB,0,England,46,0,36,84,FALSE,,"First Division, SPL, PL","Everton, Rangers, Tranmere Rovers",M
+329,Jimmy Armfield,Armfield,RB,0,England,43,0,26,88,FALSE,"WC, fft-goat",First Division,Blackpool,M
+330,Chris Woods,Woods,GK,0,England,43,0,1,82,FALSE,,"First Division, SPL, PL, MLS","Nottingham Forest, Queens Park Rangers, Norwich City, Rangers, Sheffield Wednesday, Colorado Rapids, Southampton, Burnley",M
+331,Mick Mills,M. Mills,"LB, RB, CM",0,England,42,0,28,84,FALSE,,First Division,"Portsmouth, Ipswich Town, Southampton, Stoke City",M
+332,David Batty,Batty,CM,0,England,42,0,32,83,FALSE,,"First Division, PL","Leeds United, Blackburn Rovers, Newcastle United",M
+333,Owen Hargreaves,Hargreaves,"CM, RB, RM",0,England,42,0,52,82,FALSE,,"Bundesliga, PL","Bayern Munich, Manchester United, Manchester City",M
+334,Bob Crompton,Crompton,RB,0,England,41,0,15,87,FALSE,,First Division,Blackburn Rovers,M
+335,Paul Robinson,P. Robinson,GK,0,England,41,0,8,80,FALSE,,PL,"Leeds United, Tottenham Hotspur, Blackburn Rovers, Burnley",M
+336,Nicky Butt,Butt,CM,0,England,39,0,45,80,FALSE,,PL,"Manchester United, Newcastle United, Birmingham City, South China",M
+337,Jamie Carragher,Carragher,"CB, RB, LB",0,England,38,0,16,88,FALSE,"fft-plgoat,",PL,Liverpool,M
+338,George Cohen,Cohen,RB,0,England,37,0,34,88,FALSE,WC,First Division,Fulham,M
+339,Stewart Downing,Downing,"LM, RM, CM",0,England,35,0,73,30,FALSE,,PL,"Middlesbrough, Sunderland, Aston Villa, Liverpool, West Ham United, Blackburn Rovers",M
+340,Michael Carrick,Carrick,CM,0,England,34,0,58,82,TRUE,"fft-plgoat, ",PL,"West Ham United, Swindon Town, Birmingham City, Tottenham Hotspur, Manchester United",M
+341,Kieron Dyer,Dyer,"RM, CM, RB",0,England,33,0,72,42,FALSE,,PL,"Ipswich Town, Newcastle United, West Ham United, Queens Park Rangers, Middlesbrough",M
+342,Danny Rose,Rose,LB,0,England,29,0,44,79,FALSE,,PL,"Leeds United, Watford, Peterborough United, Bristol City, Tottenham Hotspur, Sunderland, Newcastle United",M
+343,Colin Todd,Todd,CB,0,England,27,0,24,86,TRUE,,"First Division, NASL","Sunderland, Derby County, Everton, Birmingham City, Nottingham Forest, Oxford United, Vancouver Whitecaps",M
+344,Phil Jones,P. Jones,"CB, RB, CM",0,England,27,0,20,79,FALSE,,PL,"Blackburn Rovers, Manchester United",M
+345,Don Howe,Howe,RB,0,England,23,0,22,84,FALSE,,First Division,"West Bromwich Albion, Arsenal",M
+346,Nigel Martyn,Martyn,GK,0,England,23,0,2,86,FALSE,fft-plgoat,"First Division, PL","Bristol Rovers, Crystal Palace, Leeds United, Everton",M
+347,Elliot Anderson,E. Anderson,"CM, LM",0,England,23,0,72,74,FALSE,", ",PL,"Newcastle United, Bristol Rovers, Nottingham Forest, Manchester City",M
+348,Gary Pallister,Pallister,CB,0,England,22,0,20,87,FALSE,"chem-brucepallister, fft-plgoat","First Division, PL","Middlesbrough, Darlington, Manchester United",M
+349,Aaron Lennon,Lennon,"RM, LM",0,England,21,0,74,24,FALSE,", ","PL, Super Lig","Leeds United, Tottenham Hotspur, Everton, Burnley, Kayserispor",M
+350,Fabian Delph,Delph,"CM, LB",0,England,20,0,58,75,FALSE,,PL,"Leeds United, Aston Villa, Manchester City, Everton",M
+351,Peter Storey,Storey,"RB, CM",0,England,19,0,24,82,FALSE,", ",First Division,"Arsenal, Fulham",M
+352,Paul Parker,P. Parker,"RB, CB",0,England,19,0,24,83,FALSE,", ","First Division, PL","Fulham, Queens Park Rangers, Manchester United, Derby County, Sheffield United, Chelsea",M
+353,Brian Greenhoff,Greenhoff,"CB, CM",0,England,18,0,28,81,FALSE,", ",First Division,"Manchester United, Leeds United, Rochdale",M
+354,Scott Parker,S. Parker,CM,0,England,18,0,52,82,TRUE,", ",PL,"Charlton Athletic, Norwich City, Chelsea, Newcastle United, West Ham United, Tottenham Hotspur, Fulham",M
+355,Graham Rix,Rix,"LM, CM",0,England,17,0,74,42,TRUE,,"First Division, Ligue 1, SPL, PL","Arsenal, Brentford, Caen, Le Havre, Dundee, Chelsea",M
+356,Steve McMahon,McMahon,CM,0,England,17,0,64,81,FALSE,", ","First Division, PL","Everton, Aston Villa, Liverpool, Manchester City, Swindon Town",M
+357,Tom Cooper,T. Cooper,RB,0,England,15,0,16,82,FALSE,", ",First Division,"Port Vale, Derby County, Liverpool",M
+358,Tony Dorigo,Dorigo,LB,0,England,15,0,44,81,FALSE,", ","First Division, PL, Serie A","Aston Villa, Chelsea, Leeds United, Torino, Derby County, Stoke City",M
+359,Joe Gomez,Gomez,"CB, RB, LB",0,England,15,0,22,82,FALSE,", ",PL,"Charlton Athletic, Liverpool",M
+360,Djed Spence,Spence,"RB, LB",0,England,15,0,48,79,FALSE,,"PL, Ligue 1, Serie A","Middlesbrough, Nottingham Forest, Tottenham Hotspur, Rennes, Leeds United, Genoa, Inter Milan",M
+361,David Rocastle,Rocastle,"RM, CM",0,England,14,0,80,36,FALSE,", ","First Division, PL","Arsenal, Leeds United, Manchester City, Chelsea, Norwich City, Hull City",M
+362,Nigel Clough,Clough,"ST, CM",0,England,14,0,79,26,FALSE,"falsenine, ","First Division, PL","Nottingham Forest, Liverpool, Manchester City, Sheffield Wednesday, Burton Albion",M
+363,Nathaniel Clyne,Clyne,"RB, CB",0,England,14,0,38,79,FALSE,", ",PL,"Crystal Palace, Southampton, Liverpool, Bournemouth",M
+364,Kobbie Mainoo,Mainoo,CM,0,England,14,0,72,74,FALSE,", ",PL,Manchester United,M
+365,Peter Reid,Reid,CM,0,England,13,0,48,84,TRUE,", ","First Division, PL","Bolton Wanderers, Everton, Queens Park Rangers, Manchester City, Southampton, Notts County, Bury",M
+366,Tom Cleverley,Cleverley,CM,0,England,13,0,62,66,FALSE,,PL,"Manchester United, Leicester City, Watford, Wigan Athletic, Aston Villa, Everton",M
+367,Dan Burn,Burn,"CB, LB",0,England,13,0,26,81,FALSE,", ",PL,"Darlington, Fulham, Yeovil Town, Birmingham City, Wigan Athletic, Brighton, Newcastle United",M
+368,Nico O'Reilly,O'Reilly,"LB, CM",0,England,13,0,68,76,FALSE,", ,, ",PL,Manchester City,M
+369,Stan Cullis,Cullis,"CB, CM",0,England,12,0,24,87,FALSE,", ",First Division,Wolverhampton Wanderers,M
+370,Andy Sinton,Sinton,"LM, RM, LB",0,England,12,0,70,54,FALSE,", ","First Division, PL","Cambridge United, Brentford, Queens Park Rangers, Sheffield Wednesday, Tottenham Hotspur, Wolverhampton Wanderers, Burton Albion",M
+371,Trevor Sinclair,Sinclair,"RM, LM",0,England,12,0,76,36,FALSE,", ",PL,"Blackpool, Queens Park Rangers, West Ham United, Manchester City, Cardiff City",M
+372,Robert Green,Green,GK,0,England,12,0,1,79,FALSE,,PL,"Norwich City, West Ham United, Queens Park Rangers, Leeds United, Huddersfield Town, Chelsea",M
+373,Tim Flowers,T. Flowers,GK,0,England,11,0,1,84,FALSE,"fft-plgoat, ","First Division, PL","Wolverhampton Wanderers, Southampton, Blackburn Rovers, Leicester City, Stockport County, Coventry City, Manchester City",M
+374,Ruben Loftus-Cheek,Loftus-Cheek,"CM, RM",0,England,11,0,73,62,FALSE,,"PL, Serie A","Chelsea, Crystal Palace, Fulham, AC Milan",M
+375,Jarell Quansah,Quansah,"CB, RB",0,England,11,0,26,81,FALSE,,"PL, Bundesliga","Liverpool, Bristol Rovers, Bayer Leverkusen",M
+376,Ray Parlour,Parlour,"RM, CM",0,England,10,0,72,66,FALSE,fft-plgoat,"First Division, PL","Arsenal, Middlesbrough, Hull City",M
+377,Kieran Gibbs,Gibbs,LB,0,England,10,0,42,78,FALSE,", ","PL, MLS","Arsenal, Norwich City, West Bromwich Albion, Inter Miami",M
+378,Nick Pope,Pope,GK,0,England,10,0,1,84,FALSE,,PL,"Bury Town, Charlton Athletic, Burnley, Newcastle United",M
+379,Morgan Gibbs-White,Gibbs-White,"CM, RM, LM",0,England,10,0,80,38,FALSE,,PL,"Wolverhampton Wanderers, Swansea City, Sheffield United, Nottingham Forest",M
+380,Ian Callaghan,Callaghan,"RM, CM",0,England,4,0,76,58,FALSE,"WC, ","First Division, NASL","Liverpool, Fort Lauderdale Strikers, Swansea City, Crewe Alexandra",M
+381,Peter Bonetti,Bonetti,GK,0,England,7,0,1,84,FALSE,"WC, ","First Division, NASL, SPL","Chelsea, St. Louis Stars, Dundee United, Woking",M
+382,Peter Osgood,Osgood,ST,0,England,4,0,86,14,FALSE,",","First Division, NASL","Chelsea, Southampton, Norwich City, Philadelphia Fury",M
+383,Brian Talbot,Talbot,CM,0,England,6,0,66,78,FALSE,", ",First Division,"Ipswich Town, Arsenal, Watford, Stoke City, West Bromwich Albion, Fulham, Aldershot",M
+384,Laurie Cunningham,Cunningham,"LM, RM",0,England,6,0,83,18,FALSE,", ","First Division, La Liga, Ligue 1","Leyton Orient, West Bromwich Albion, Real Madrid, Manchester United, Sporting Gijon, Marseille, Leicester City, Rayo Vallecano, Charleroi, Wimbledon",M
+385,Cyrille Regis,Regis,ST,0,England,5,0,85,16,FALSE,",, ","First Division, PL","West Bromwich Albion, Coventry City, Aston Villa, Wolverhampton Wanderers, Wycombe Wanderers, Chester City",M
+386,John Gregory,Gregory,"CM, RB, LB",0,England,6,0,64,72,TRUE,", ",First Division,"Northampton Town, Aston Villa, Brighton, Queens Park Rangers, Derby County, Plymouth Argyle, Bolton Wanderers",M
+387,Clive Allen,Allen,ST,0,England,5,0,88,10,TRUE,", ","First Division, Ligue 1, PL","Queens Park Rangers, Crystal Palace, Tottenham Hotspur, Bordeaux, Manchester City, Chelsea, West Ham United, Millwall, Carlisle United",M
+388,Gary Stevens,G. A. Stevens,"CB, RB, CM",0,England,7,0,28,79,FALSE,", ","First Division, PL","Brighton, Tottenham Hotspur, Portsmouth",M
+389,Tony Cottee,Cottee,ST,0,England,7,0,85,10,FALSE,chem-cotteemcavennie,"First Division, PL","West Ham United, Everton, Selangor, Leicester City, Birmingham City, Norwich City, Barnet, Millwall",M
+390,Lee Sharpe,Sharpe,"LM, LB",0,England,8,0,77,34,FALSE,", ","First Division, PL, Serie A","Torquay United, Manchester United, Leeds United, Sampdoria, Bradford City, Portsmouth, Exeter City, Grindavik",M
+391,John Salako,Salako,LM,0,England,5,0,74,26,FALSE,", ","First Division, PL","Crystal Palace, Swansea City, Coventry City, Fulham, Bolton Wanderers, Charlton Athletic, Reading, Brentford",M
+392,Matt Le Tissier,Le Tissier,"CM, ST",0,England,8,0,91,18,FALSE,", fft-plgoat, ","First Division, PL",Southampton,M
+393,Steve Howey,Howey,CB,0,England,4,0,20,78,FALSE,,"First Division, PL, MLS","Newcastle United, Manchester City, Leicester City, Bolton Wanderers, New England Revolution, Hartlepool United",M
+394,Ian Walker,I. Walker,GK,0,England,4,0,1,78,FALSE,,"First Division, PL","Tottenham Hotspur, Oxford United, Ipswich Town, Leicester City, Bolton Wanderers",M
+395,Andy Hinchcliffe,Hinchcliffe,LB,0,England,7,0,52,79,FALSE,,"First Division, PL","Manchester City, Everton, Sheffield Wednesday",M
+396,Dion Dublin,Dublin,"ST, CB",0,England,4,0,82,64,FALSE,fft-plgoat,"PL, SPL","Norwich City, Cambridge United, Barnet, Manchester United, Coventry City, Millwall, Aston Villa, Leicester City, Celtic",M
+397,Kevin Phillips,Kev. Phillips,ST,0,England,8,0,86,10,FALSE,"chem-phillipsquinn, fft-plgoat",PL,"Watford, Sunderland, Southampton, Aston Villa, West Bromwich Albion, Birmingham City, Blackpool, Crystal Palace, Leicester City",M
+398,Jonathan Woodgate,Woodgate,CB,0,England,8,0,18,86,FALSE,", ","PL, La Liga","Leeds United, Newcastle United, Real Madrid, Middlesbrough, Tottenham Hotspur, Stoke City",M
+399,Chris Powell,Powell,LB,0,England,5,0,28,78,FALSE,,PL,"Crystal Palace, Aldershot, Southend United, Derby County, Charlton Athletic, West Ham United, Watford, Leicester City",M
+400,James Beattie,J. Beattie,ST,0,England,5,0,81,14,FALSE,", ,","PL, SPL","Blackburn Rovers, Southampton, Everton, Sheffield United, Stoke City, Rangers, Blackpool, Accrington Stanley",M
+401,Andrew Johnson,And. Johnson,ST,0,England,8,0,80,14,FALSE,,PL,"Birmingham City, Crystal Palace, Everton, Fulham, Queens Park Rangers",M
+402,Luke Young,L. Young,"RB, LB",0,England,7,0,32,78,FALSE,,PL,"Tottenham Hotspur, Charlton Athletic, Middlesbrough, Aston Villa, Queens Park Rangers",M
+403,Ben Foster,Foster,GK,0,England,8,0,1,80,FALSE,"fft-plgoat, ",PL,"Stoke City, Bristol City, Wrexham, Manchester United, Watford, Birmingham City, West Bromwich Albion",M
+404,David Bentley,D. Bentley,RM,0,England,7,0,76,24,FALSE,", ","PL, Russian Premier League","Arsenal, Norwich City, Blackburn Rovers, Tottenham Hotspur, Birmingham City, West Ham United, FC Rostov",M
+405,Scott Carson,Carson,GK,0,England,4,0,1,78,FALSE,,"PL, Super Lig","Leeds United, Liverpool, Sheffield Wednesday, Charlton Athletic, Aston Villa, West Bromwich Albion, Bursaspor, Wigan Athletic, Derby County, Manchester City",M
+406,Carlton Cole,C. Cole,ST,0,England,7,0,74,18,FALSE,", ","PL, SPL, Liga 1 Indonesia","Chelsea, Wolverhampton Wanderers, Charlton Athletic, Aston Villa, West Ham United, Celtic, Sacramento Republic, Persib Bandung",M
+407,Tom Huddlestone,Huddlestone,"CM, CB",0,England,4,0,60,74,FALSE,", ",PL,"Derby County, Tottenham Hotspur, Wolverhampton Wanderers, Hull City, Manchester United",M
+408,Michael Dawson,Dawson,CB,0,England,4,0,22,81,FALSE,", ",PL,"Nottingham Forest, Tottenham Hotspur, Hull City",M
+409,Jack Butland,Butland,GK,0,England,9,0,1,79,FALSE,,"PL, SPL","Birmingham City, Cheltenham Town, Stoke City, Barnsley, Leeds United, Derby County, Crystal Palace, Manchester United, Rangers",M
+410,Jake Livermore,Livermore,"CM, CB",0,England,7,0,52,74,FALSE,", ",PL,"Tottenham Hotspur, MK Dons, Crewe Alexandra, Peterborough United, Derby County, Ipswich Town, Leeds United, Hull City, West Bromwich Albion, Watford",M
+411,Jonjo Shelvey,Shelvey,CM,0,England,6,0,68,60,FALSE,,"PL, Super Lig","Charlton Athletic, Liverpool, Blackpool, Swansea City, Newcastle United, Nottingham Forest, Caykur Rizespor, Eyupspor, Burnley",M
+412,Fraser Forster,Forster,GK,0,England,6,0,1,80,FALSE,,"SPL, PL","Newcastle United, Stockport County, Bristol Rovers, Norwich City, Celtic, Southampton, Tottenham Hotspur",M
+413,Dominic Solanke,Solanke,ST,0,England,5,0,82,22,FALSE,",","Eredivisie, PL","Chelsea, Vitesse, Liverpool, Bournemouth, Tottenham Hotspur",M
+414,Lewis Dunk,Dunk,CB,0,England,6,0,28,82,FALSE,", ",PL,"Brighton, Bristol City",M
+415,James Maddison,Maddison,"CM, LM, RM",0,England,7,0,83,32,FALSE,,"SPL, PL","Coventry City, Norwich City, Aberdeen, Leicester City, Tottenham Hotspur",M
+416,Fikayo Tomori,Tomori,CB,0,England,6,0,20,83,FALSE,", ","PL, Serie A","Chelsea, Brighton, Hull City, Derby County, AC Milan",M
+417,Ainsley Maitland-Niles,Maitland-Niles,"RB, LB, RM, CM",0,England,5,0,56,75,FALSE,", ","PL, Serie A, Ligue 1","Arsenal, Ipswich Town, West Bromwich Albion, Roma, Southampton, Lyon, Everton",M
+418,Dean Henderson,D. Henderson,GK,0,England,6,0,1,82,FALSE,,PL,"Manchester United, Stockport County, Grimsby Town, Shrewsbury Town, Sheffield United, Nottingham Forest, Crystal Palace",M
+419,Sam Johnstone,Johnstone,GK,0,England,4,0,1,78,FALSE,,"PL, SPL","Manchester United, Oldham Athletic, Scunthorpe United, Walsall, Yeovil Town, Doncaster Rovers, Preston North End, Aston Villa, West Bromwich Albion, Crystal Palace, Wolverhampton Wanderers, Celtic",M
+420,Aaron Ramsdale,Ramsdale,GK,0,England,5,0,2,80,FALSE,,PL,"Sheffield United, Worksop Town, Bournemouth, Chesterfield, AFC Wimbledon, Arsenal, Southampton, Newcastle United",M
+421,Levi Colwill,Colwill,"CB, LB",0,England,5,0,26,82,FALSE,", ",PL,"Chelsea, Huddersfield Town, Brighton",M
+422,Rico Lewis,Lewis,"RB, LB, CM",0,England,5,0,56,76,FALSE,,PL,Manchester City,M
+423,Adam Wharton,Wharton,CM,0,England,4,0,64,78,FALSE,,PL,"Blackburn Rovers, Crystal Palace",M
+424,Angel Gomes,Gomes,"CM, LM",0,England,4,0,72,58,FALSE,", ","PL, Primeira Liga, Ligue 1","Manchester United, Boavista, Lille, Marseille",M
+425,Lewis Hall,L. Hall,"LB, CM",0,England,9,0,54,80,FALSE,", ",PL,"Chelsea, Newcastle United",M
+426,Tino Livramento,Livramento,"RB, LB",0,England,6,0,48,80,FALSE,,PL,"Chelsea, Southampton, Newcastle United",M
+427,James Garner,Garner,"CM, RB",0,England,6,0,60,76,FALSE,,PL,"Manchester United, Watford, Nottingham Forest, Everton",M
+428,James Trafford,Trafford,GK,0,England,5,0,2,80,FALSE,,PL,"Manchester City, Accrington Stanley, Bolton Wanderers, Burnley, Leeds United",M
+429,Rio Ngumoha,Ngumoha,"LM, RM",0,England,4,0,76,18,FALSE,", ",PL,Liverpool,M
+430,Stuart Ripley,Ripley,RM,0,England,2,0,73,24,FALSE,", ","First Division, PL","Middlesbrough, Bolton Wanderers, Blackburn Rovers, Southampton, Barnsley",M
+431,Steve Bould,Bould,CB,0,England,2,0,22,85,FALSE,"chem-seamanadams, ","First Division, PL","Stoke City, Torquay United, Arsenal, Sunderland",M
+432,Barry Venison,Venison,"RB, CB, CM",0,England,2,0,34,79,FALSE,,"First Division, PL, Super Lig","Sunderland, Liverpool, Newcastle United, Galatasaray, Southampton",M
+433,Warren Barton,W. Barton,"RB, CB",0,England,3,0,32,78,FALSE,", ","First Division, PL","Maidstone United, Wimbledon, Newcastle United, Derby County, Queens Park Rangers",M
+434,Stan Collymore,Collymore,ST,0,England,3,0,84,12,FALSE,"chem-fowlercollymore,","PL, La Liga","Walsall, Wolverhampton Wanderers, Crystal Palace, Southend United, Nottingham Forest, Liverpool, Aston Villa, Fulham, Leicester City, Bradford City, Real Oviedo",M
+435,John Scales,Scales,CB,0,England,3,0,20,79,FALSE,,"First Division, PL","Bristol Rovers, Wimbledon, Liverpool, Tottenham Hotspur, Ipswich Town",M
+436,Colin Cooper,C. Cooper,"CB, LB",0,England,2,0,24,79,FALSE,", ","First Division, PL","Middlesbrough, Millwall, Nottingham Forest, Sunderland",M
+437,Jason Wilcox,Wilcox,LM,0,England,3,0,75,30,FALSE,,"First Division, PL","Blackburn Rovers, Leeds United, Leicester City, Blackpool",M
+438,Tim Sherwood,Sherwood,CM,0,England,3,0,64,75,TRUE,", ","First Division, PL","Watford, Norwich City, Blackburn Rovers, Tottenham Hotspur, Portsmouth, Coventry City",M
+439,Michael Gray,Gray,"LB, LM",0,England,3,0,38,76,FALSE,", ","PL, SPL","Sunderland, Celtic, Blackburn Rovers, Leeds United, Wolverhampton Wanderers, Sheffield Wednesday",M
+440,Richard Wright,Rich. Wright,GK,0,England,2,0,1,78,FALSE,,PL,"Ipswich Town, Arsenal, Everton, West Ham United, Southampton, Sheffield United, Preston North End, Manchester City",M
+441,Paul Konchesky,Konchesky,LB,0,England,2,0,36,76,FALSE,", ",PL,"Charlton Athletic, Tottenham Hotspur, West Ham United, Fulham, Liverpool, Nottingham Forest, Leicester City, Queens Park Rangers, Gillingham",M
+442,Zat Knight,Knight,CB,0,England,2,0,18,77,FALSE,,"PL, MLS","Fulham, Peterborough United, Aston Villa, Bolton Wanderers, Colorado Rapids, Reading",M
+443,Nicky Shorey,Shorey,LB,0,England,2,0,44,76,FALSE,,"PL, ISL","Leyton Orient, Reading, Aston Villa, Nottingham Forest, Fulham, West Bromwich Albion, Bristol City, Portsmouth, Pune City, Colchester United",M
+444,Stephen Warnock,Warnock,"LB, CM",0,England,2,0,36,77,FALSE,,PL,"Liverpool, Bradford City, Coventry City, Blackburn Rovers, Aston Villa, Bolton Wanderers, Leeds United, Derby County, Wigan Athletic, Burton Albion",M
+445,Gabriel Agbonlahor,Agbonlahor,"ST, LM, RM",0,England,3,0,79,18,FALSE,,PL,"Aston Villa, Watford, Sheffield Wednesday",M
+446,Bobby Zamora,Zamora,ST,0,England,2,0,79,16,FALSE,",",PL,"Bristol Rovers, Bath City, Brighton, Tottenham Hotspur, West Ham United, Fulham, Queens Park Rangers",M
+447,Jack Rodwell,Rodwell,"CM, CB",0,England,3,0,54,73,FALSE,", ","PL, A-League","Everton, Manchester City, Sunderland, Blackburn Rovers, Sheffield United, Western Sydney Wanderers, Sydney FC",M
+448,Leon Osman,L. Osman,"CM, RM, LM",0,England,2,0,72,56,FALSE,,PL,"Everton, Carlisle United, Derby County",M
+449,Wilfried Zaha,Zaha,"LM, ST, RM",0,England,2,0,84,18,FALSE,", ","PL, Super Lig, Ligue 1, MLS","Crystal Palace, Manchester United, Cardiff City, Galatasaray, Lyon, Charlotte FC",M
+450,Calum Chambers,Chambers,"RB, CB, CM",0,England,3,0,32,77,FALSE,,PL,"Southampton, Arsenal, Middlesbrough, Fulham, Aston Villa, Cardiff City",M
+451,Danny Drinkwater,Drinkwater,CM,0,England,3,0,58,75,FALSE,", ","PL, Super Lig","Manchester United, Huddersfield Town, Cardiff City, Watford, Barnsley, Leicester City, Chelsea, Burnley, Aston Villa, Kasimpasa, Reading",M
+452,Tom Heaton,Heaton,GK,0,England,3,0,1,79,FALSE,,PL,"Manchester United, Swindon Town, Royal Antwerp, Cardiff City, Queens Park Rangers, Rochdale, Wycombe Wanderers, Bristol City, Burnley, Aston Villa",M
+453,Aaron Cresswell,Cresswell,"LB, CB",0,England,3,0,52,78,FALSE,,PL,"Tranmere Rovers, Ipswich Town, West Ham United, Stoke City",M
+454,James Tarkowski,Tarkowski,CB,0,England,2,0,26,82,FALSE,", ",PL,"Oldham Athletic, Brentford, Burnley, Everton",M
+455,Callum Hudson-Odoi,Hudson-Odoi,"LM, RM",0,England,3,0,78,20,FALSE,", ","PL, Bundesliga","Chelsea, Bayer Leverkusen, Nottingham Forest",M
+456,Harvey Barnes,H. Barnes,LM,0,England,2,0,80,20,FALSE,", ",PL,"Leicester City, MK Dons, Barnsley, West Bromwich Albion, Newcastle United",M
+457,Ben Godfrey,Godfrey,"CB, RB, LB",0,England,2,0,20,77,FALSE,", ","PL, Serie A, Superliga, SPL","York City, Norwich City, Shrewsbury Town, Everton, Atalanta, Ipswich Town, Sheffield United, Brondby, Rangers",M
+458,Tyrick Mitchell,Mitchell,LB,0,England,2,0,38,79,FALSE,", ",PL,Crystal Palace,M
+459,Kyle Walker-Peters,Walker-Peters,"RB, LB",0,England,2,0,44,78,FALSE,,PL,"Tottenham Hotspur, Southampton, West Ham United",M
+460,Jarrad Branthwaite,Branthwaite,CB,0,England,3,0,24,83,FALSE,,"PL, Eredivisie","Carlisle United, Everton, Blackburn Rovers, PSV Eindhoven",M
+461,Trevoh Chalobah,T. Chalobah,"CB, RB, CM",0,England,3,0,28,81,FALSE,"Chalobahfam, ,","PL, Ligue 1, Serie A","Chelsea, Ipswich Town, Huddersfield Town, Lorient, Crystal Palace, Como",M
+462,Alex Scott,A. Scott,CM,0,England,2,0,68,72,FALSE,", ",PL,"Guernsey, Bristol City, Bournemouth",M
+463,Kevin Richardson,Kev. Richardson,CM,0,England,1,0,56,79,FALSE,", ","First Division, La Liga, PL","Everton, Watford, Arsenal, Real Sociedad, Aston Villa, Coventry City, Southampton, Barnsley, Blackpool",M
+464,Neil Ruddock,Ruddock,CB,0,England,1,0,28,79,FALSE,", ","First Division, PL","Millwall, Tottenham Hotspur, Southampton, Liverpool, Queens Park Rangers, West Ham United, Crystal Palace, Swindon Town",M
+465,David Unsworth,Unsworth,"CB, LB",0,England,1,0,44,78,TRUE,", ","First Division, PL","Everton, West Ham United, Aston Villa, Portsmouth, Ipswich Town, Sheffield United, Wigan Athletic, Burnley, Huddersfield Town",M
+466,Chris Sutton,Sutton,"ST, CB",0,England,1,0,84,38,FALSE,", chem-shearersutton, ,","First Division, PL, SPL","Norwich City, Blackburn Rovers, Chelsea, Celtic, Birmingham City, Aston Villa",M
+467,Lee Hendrie,Hendrie,"CM, RM",0,England,1,0,70,52,FALSE,", ",PL,"Aston Villa, Stoke City, Sheffield United, Leicester City, Blackpool, Derby County, Brighton, Bradford City",M
+468,Steve Guppy,Guppy,LM,0,England,1,0,73,26,FALSE,,"PL, SPL, MLS","Wycombe Wanderers, Newcastle United, Port Vale, Leicester City, Celtic, Leeds United, Stoke City, DC United, Stevenage",M
+469,Seth Johnson,S. Johnson,"CM, LB",0,England,1,0,52,74,FALSE,", ",PL,"Crewe Alexandra, Derby County, Leeds United",M
+470,Michael Ball,M. Ball,"LB, CB",0,England,1,0,34,77,FALSE,,"PL, SPL, Eredivisie","Everton, Rangers, PSV Eindhoven, Manchester City, Leicester City",M
+471,Gavin McCann,McCann,CM,0,England,1,0,46,76,FALSE,", ",PL,"Everton, Sunderland, Aston Villa, Bolton Wanderers",M
+472,Michael Ricketts,Ricketts,ST,0,England,1,0,75,12,FALSE,", ",PL,"Walsall, Bolton Wanderers, Middlesbrough, Leeds United, Stoke City, Cardiff City, Burnley, Southend United, Preston North End, Oldham Athletic, Tranmere Rovers",M
+473,Lee Bowyer,Bowyer,"CM, RM",0,England,1,0,76,66,FALSE,",",PL,"Charlton Athletic, Leeds United, West Ham United, Newcastle United, Birmingham City, Ipswich Town",M
+474,David Dunn,Dunn,CM,0,England,1,0,74,48,FALSE,,PL,"Blackburn Rovers, Birmingham City, Oldham Athletic",M
+475,Anthony Gardner,Gardner,CB,0,England,1,0,18,77,FALSE,", ",PL,"Port Vale, Tottenham Hotspur, Everton, Hull City, Crystal Palace, Sheffield Wednesday",M
+476,Alan Thompson,A. Thompson,"LM, CM",0,England,1,0,75,54,FALSE,", ","PL, SPL","Newcastle United, Bolton Wanderers, Aston Villa, Celtic, Leeds United, Hartlepool United",M
+477,Chris Kirkland,Kirkland,GK,0,England,1,0,1,79,FALSE,,PL,"Coventry City, Liverpool, West Bromwich Albion, Wigan Athletic, Doncaster Rovers, Leicester City, Sheffield Wednesday, Preston North End",M
+478,Joey Barton,J. Barton,CM,0,England,1,0,60,77,FALSE,", ","PL, Ligue 1, SPL","Manchester City, Newcastle United, Queens Park Rangers, Marseille, Burnley, Rangers",M
+479,Dean Ashton,Ashton,ST,0,England,1,0,81,14,FALSE,",, ",PL,"Crewe Alexandra, Norwich City, West Ham United",M
+480,Kevin Davies,K. Davies,ST,0,England,1,0,78,26,FALSE,", chem-nolandavies,",PL,"Chesterfield, Southampton, Blackburn Rovers, Millwall, Bolton Wanderers, Preston North End",M
+481,Jay Bothroyd,Bothroyd,ST,0,England,1,0,75,14,FALSE,,"PL, Serie A, Thai League 1, J1 League","Coventry City, Perugia, Blackburn Rovers, Charlton Athletic, Wolverhampton Wanderers, Stoke City, Cardiff City, Queens Park Rangers, Sheffield Wednesday, Muangthong United, Jubilo Iwata, Hokkaido Consadole Sapporo",M
+482,Matt Jarvis,Jarvis,"LM, RM",0,England,1,0,72,24,FALSE,", ",PL,"Gillingham, Wolverhampton Wanderers, West Ham United, Norwich City, Walsall, Woking",M
+483,Fraizer Campbell,F. Campbell,ST,0,England,1,0,73,16,FALSE,", ",PL,"Manchester United, Royal Antwerp, Hull City, Tottenham Hotspur, Sunderland, Cardiff City, Crystal Palace, Huddersfield Town",M
+484,Martin Kelly,M. Kelly,"RB, CB",0,England,1,0,22,76,FALSE,", ",PL,"Liverpool, Huddersfield Town, Crystal Palace, West Bromwich Albion, Wigan Athletic",M
+485,John Ruddy,Ruddy,GK,0,England,1,0,1,78,FALSE,,"PL, SPL","Cambridge United, Everton, Walsall, Stockport County, Wrexham, Bristol City, Crewe Alexandra, Motherwell, Norwich City, Wolverhampton Wanderers, Birmingham City, Newcastle United",M
+486,Carl Jenkinson,Jenkinson,RB,0,England,1,0,32,74,FALSE,", ","PL, A-League","Charlton Athletic, Arsenal, West Ham United, Birmingham City, Nottingham Forest, Melbourne City, Newcastle Jets, Bromley",M
+487,Ryan Shawcross,Shawcross,CB,0,England,1,0,24,81,FALSE,", ","PL, MLS","Manchester United, Royal Antwerp, Stoke City, Inter Miami",M
+488,Jay Rodriguez,Rodriguez,"ST, LM",0,England,1,0,78,20,FALSE,,PL,"Burnley, Stirling Albion, Barnsley, Southampton, West Bromwich Albion, Wrexham",M
+489,Jon Flanagan,Flanagan,"RB, LB",0,England,1,0,24,75,FALSE,", ","PL, SPL, Belgian Pro League","Liverpool, Burnley, Bolton Wanderers, Rangers, Charleroi, HB Koge",M
+490,Ryan Mason,Mason,CM,0,England,1,0,64,66,TRUE,", ","PL, Ligue 1","Tottenham Hotspur, Yeovil Town, Doncaster Rovers, Millwall, Lorient, Swindon Town, Hull City",M
+491,Nathan Redmond,Redmond,"LM, RM",0,England,1,0,75,22,FALSE,,"PL, Super Lig","Birmingham City, Burton Albion, Norwich City, Southampton, Besiktas, Burnley, Sheffield Wednesday, Blackburn Rovers",M
+492,Jack Cork,Cork,CM,0,England,1,0,52,76,FALSE,,PL,"Chelsea, Bournemouth, Scunthorpe United, Southampton, Watford, Coventry City, Burnley, Swansea City",M
+493,Lewis Cook,L. Cook,"CM, RB",0,England,1,0,56,78,FALSE,,PL,"Leeds United, Bournemouth",M
+494,Nathaniel Chalobah,N. Chalobah,"CM, CB",0,England,1,0,50,74,FALSE,"Chalobahfam,","PL, Serie A","Chelsea, Watford, Nottingham Forest, Middlesbrough, Burnley, Reading, Napoli, Fulham, West Bromwich Albion, Sheffield Wednesday, Charlton Athletic",M
+495,Alex McCarthy,McCarthy,GK,0,England,1,0,1,78,FALSE,,PL,"Reading, Yeovil Town, Brentford, Leeds United, Ipswich Town, Queens Park Rangers, Crystal Palace, Southampton, Leicester City",M
+496,Patrick Bamford,Bamford,ST,0,England,1,0,79,20,FALSE,", ",PL,"Nottingham Forest, Chelsea, MK Dons, Derby County, Middlesbrough, Crystal Palace, Norwich City, Burnley, Leeds United, Sheffield United",M
+497,James Justin,Justin,"RB, LB, CB",0,England,1,0,48,78,FALSE,,PL,"Luton Town, Leicester City, Leeds United",M
+498,Eddie Nketiah,Nketiah,ST,0,England,1,0,78,18,FALSE,,PL,"Arsenal, Leeds United, Crystal Palace",M
+499,Rachel Brown-Finnis,Brown-Finnis,GK,0,England,82,0,1,88,FALSE,"fft-goat, ","WPL, Besta deild kvenna, WSL","Liverpool, IBV, Everton, Burnley",F
+500,Karen Bardsley,Bardsley,GK,0,England,81,0,1,89,FALSE,"fft-goat,","WPS, Damallsvenskan, WPL, WSL, NWSL","Ajax America, Pali Blues, Sky Blue FC, Linkoping, Lincoln Ladies, Manchester City, OL Reign",F
+501,Mary Phillip,Phillip,"CB, RB, LB",0,England,65,0,24,88,FALSE,"fft-goat, ,",WPL,"Millwall Lionesses, Fulham, Arsenal, Chelsea",F
+502,Pauline Cope,Cope,GK,0,England,60,0,1,90,FALSE,"fft-goat,","WPL, Damallsvenskan","Millwall Lionesses, Tyreso, Arsenal, Croydon, Charlton Athletic",F
+503,Mary Earps,Earps,GK,0,England,53,0,2,92,FALSE,"EURO, fft-goat,","WSL, Frauen-Bundesliga, Division 1 Feminine","Doncaster Rovers Belles, Birmingham City, Bristol Academy, Reading, VfL Wolfsburg, Manchester United, PSG, London City Lionesses",F
+504,Siobhan Chamberlain,S. Chamberlain,GK,0,England,50,0,1,84,FALSE,", ","WPL, WSL, WSL 2","Chelsea, Fulham, Birmingham City, Vancouver Whitecaps, Bristol Academy, Arsenal, Notts County, Liverpool, Manchester United",F
+505,Becky Easton,Easton,"CM, RB",0,England,44,0,54,80,FALSE,", ","WPL, WSL","Knowsley United, Liverpool, Everton, Doncaster Rovers Belles",F
+506,Niamh Charles,Charles,"LB, RB, RM",0,England,33,0,56,85,FALSE,"EURO, ,",WSL,"Liverpool, Chelsea",F
+507,Hannah Hampton,Hampton,GK,0,England,31,0,4,90,FALSE,EURO,WSL,"Birmingham City, Aston Villa, Chelsea",F
+508,Carly Telford,Telford,GK,0,England,28,0,1,82,FALSE,,"WPL, WSL, A-League Women, NWSL","Sunderland, Leeds Carnegie, Chelsea, Perth Glory, Notts County, San Diego Wave",F
+509,Julie Fletcher,Ju. Fletcher,"LB, CB",0,England,28,0,28,81,FALSE,", ",WPL,"Millwall Lionesses, Croydon, Charlton Athletic, Arsenal",F
+510,Leanne Hall,Lea. Hall,GK,0,England,24,0,1,80,FALSE,,WPL,"Doncaster Belles, Fulham, Leeds Carnegie, Leicester City, Birmingham City",F
+511,Danielle Murphy,D. Murphy,"CM, LB, RB",0,England,23,0,52,79,FALSE,,WPL,"Millwall Lionesses, Charlton Athletic, Barnet",F
+512,Dunia Susi,Susi,"CB, RB, ST",0,England,21,0,48,80,FALSE,",","WPL, WSL","Fulham, Arsenal, Richmond Kickers, Birmingham City, Chelsea, Notts County",F
+513,Tara Proctor,Proctor,CB,0,England,20,0,20,82,FALSE,", ",WPL,"Croydon, Charlton Athletic, Brighton",F
+514,Esme Morgan,Morgan,"CB, RB",0,England,20,0,28,83,FALSE,EURO,"WSL, NWSL","Manchester City, Everton, Washington Spirit",F
+515,Claire Rafferty,Rafferty,"LB, LM",0,England,18,0,48,81,FALSE,", ","WPL, WSL","Millwall Lionesses, Chelsea, West Ham United",F
+516,Abbie McManus,McManus,CB,0,England,18,0,24,80,FALSE,", ",WSL,"Manchester City, Sheffield, Manchester United, Tottenham Hotspur, Leicester City",F
+517,Kay Hawke,Hawke,"LB, CB",0,England,14,0,28,78,FALSE,", ","WPL, WSL","Sheffield Wednesday, Doncaster Rovers Belles, Lincoln Ladies",F
+518,Katie Zelem,Zelem,CM,0,England,12,0,68,74,FALSE,,"WSL, Serie A Femminile, NWSL","Liverpool, Juventus, Manchester United, Angel City, London City Lionesses",F
+519,Ellie Roebuck,Roebuck,GK,0,England,11,0,2,82,FALSE,"EURO, ","WSL, Liga F","Sheffield United, Manchester City, Barcelona, Aston Villa",F
+520,Leanne Champ,Champ,"RB, CM",0,England,10,0,38,78,FALSE,", ","WPL, WSL","Millwall Lionesses, Arsenal, Chelsea, Pali Blues",F
+521,Fern Whelan,Whelan,"CB, RB",0,England,10,0,22,78,FALSE,", ","WPL, WSL","Liverpool, Everton, Notts County, Brighton",F
+522,Jo Fletcher,Jo Fletcher,GK,0,England,9,0,1,78,FALSE,,WPL,"Tranmere Rovers, Doncaster Rovers Belles, Birmingham City, Charlton Athletic, Everton, Liverpool",F
+523,Kelly McDougall,McDougall,CM,0,England,9,0,60,72,FALSE,,WPL,"Everton, Sunderland",F
+524,Gilly Flaherty,Flaherty,CB,0,England,9,0,26,80,FALSE,", ","WPL, WSL","Arsenal, Chelsea, West Ham United, Liverpool",F
+525,Danielle Buet,Buet,CM,0,England,8,0,64,68,FALSE,,"WPL, WSL","Arsenal, Chelsea, Notts County, Brighton",F
+526,Laura Coombs,Coombs,CM,0,England,7,0,70,68,FALSE,,"WPL, WSL, Serie A Femminile","Arsenal, Chelsea, Barnet, Liverpool, Manchester City, Fiorentina",F
+527,Carmaine Walker,Car. Walker,"ST, CB",0,England,6,0,68,66,FALSE,", ",WPL,"Croydon, Charlton Athletic, Arsenal, Chelsea, Millwall Lionesses",F
+528,Corinne Yorston,Yorston,"CB, CM",0,England,6,0,36,76,FALSE,", ","WPL, WSL","Fulham, Arsenal, Bristol Academy, Yeovil Town",F
+529,Jessica Naz,Naz,"ST, RM, LM",0,England,6,0,76,22,FALSE,,WSL,"Arsenal, Tottenham Hotspur",F
+530,Katie Robinson,K. Robinson,"RM, LM",0,England,5,0,75,24,FALSE,", ",WSL,"Bristol City, Brighton, Charlton Athletic, Aston Villa, Everton",F
+531,Aran Embleton,Embleton,"ST, RM",0,England,4,0,74,18,FALSE,,"WPL, WSL 2","Sunderland, Doncaster Belles, Durham",F
+532,Ellen Maggs,Maggs,"ST, CM",0,England,4,0,72,28,FALSE,", ",WPL,"Arsenal, Birmingham City, Leeds Carnegie",F
+533,Amy James-Turner,James-Turner,CB,0,England,4,0,20,78,FALSE,", ","WSL, NWSL","Doncaster Rovers Belles, Leeds United, Sheffield, Lincoln Ladies, Notts County, Liverpool, Manchester United, Orlando Pride, Tottenham Hotspur",F
+534,Ebony Salmon,Salmon,ST,0,England,4,0,78,16,FALSE,,"WSL, NWSL","Aston Villa, Manchester United, Sheffield United, Bristol City, Racing Louisville, Houston Dash",F
+535,Millie Turner,M. Turner,CB,0,England,4,0,24,80,FALSE,", ",WSL,"Everton, Bristol City, Manchester United",F
+536,Taylor Hinds,Hinds,"LB, RB",0,England,4,0,48,78,FALSE,", ",WSL,"Arsenal, Everton, Liverpool",F
+537,Sarah Reed,Reed,CM,0,England,3,0,58,68,FALSE,,WPL,"Tranmere Rovers, Everton, Leeds United",F
+538,Una Nwajei,Nwajei,ST,0,England,3,0,74,16,FALSE,", ","WPL, Toppserien","Southampton Saints, Fulham, Charlton Athletic, Amazon Grimstad",F
+539,Hannah Blundell,Blundell,"LB, RB",0,England,3,0,46,79,FALSE,", ",WSL,"Chelsea, Manchester United",F
+540,Gabby George,George,"LB, CB",0,England,3,0,44,78,FALSE,",",WSL,"Blackpool, Everton, Manchester United",F
+541,Laura Blindkilde Brown,Blindkilde Brown,CM,0,England,3,0,70,64,FALSE,,WSL,"Birmingham City, Aston Villa, Manchester City",F
+542,Missy Bo Kearns,Kearns,CM,0,England,3,0,68,66,FALSE,,WSL,"Liverpool, Aston Villa",F
+543,Laura Cooper,L. Cooper,CM,0,England,2,0,56,70,FALSE,,"WPL, WSL","Doncaster Belles, Birmingham City, Bristol Academy",F
+544,Drew Spence,Dr. Spence,CM,0,England,2,0,70,68,FALSE,,WSL,"Fulham, Chelsea, Tottenham Hotspur",F
+545,Anna Moorhouse,Moorhouse,GK,0,England,2,0,1,80,FALSE,"EURO, ","WSL, Division 1 Feminine, NWSL","Everton, Durham, Sunderland, Arsenal, West Ham United, Bordeaux, Orlando Pride",F
+546,Grace Fisk,Fisk,CB,0,England,2,0,22,79,FALSE,", ",WSL,"Millwall Lionesses, West Ham United, Liverpool",F
+547,Anouk Denton,Denton,"RB, LB",0,England,2,0,46,77,FALSE,", ",WSL,"Arsenal, West Ham United",F
+548,Layla Young,Lay. Young,"CB, RB",0,England,1,0,18,74,FALSE,,WPL,"Doncaster Belles, Fulham, Leeds United",F
+549,Alexa Hunn,Hunn,"RM, ST",0,England,1,0,70,18,FALSE,,WPL,Charlton Athletic,F
+550,Michelle Hickmott,Hickmott,LB,0,England,1,0,28,74,FALSE,,WPL,"Birmingham City, Charlton Athletic, Coventry City",F
+551,Lizzie Durack,Durack,GK,0,England,1,0,1,76,FALSE,,"A-League Women, WSL","Western Sydney Wanderers, Everton, Notts County, Doncaster Rovers Belles, Chelsea",F
+552,Jemma Rose,J. Rose,CB,0,England,1,0,20,76,FALSE,,WSL,"Plymouth Argyle, Birmingham City, Bristol Academy, Arsenal",F
+553,Lauren Bruton,Bruton,"RM, ST",0,England,1,0,72,20,FALSE,", ","WPL, WSL, WSL 2","Arsenal, Reading, Charlton Athletic",F
+554,Sandy MacIver,MacIver,GK,0,England,1,0,1,77,FALSE,,"WSL, NWSL","Everton, Manchester City, Washington Spirit",F
+555,Ruby Mace,Mace,"CM, CB",0,England,1,0,56,77,FALSE,", ",WSL,"Arsenal, Birmingham City, Manchester City, Leicester City, Everton",F
+556,Khiara Keating,Keating,GK,0,England,1,0,2,79,FALSE,"EURO, ",WSL,"Manchester City, Coventry United, Fylde",F
+557,Freya Godfrey,F. Godfrey,"LM, RM, ST",0,England,1,0,74,20,FALSE,,"WSL, WSL 2","Arsenal, Ipswich Town, Charlton Athletic, London City Lionesses",F
